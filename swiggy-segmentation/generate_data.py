@@ -73,5 +73,5 @@ for col in ["RatingGiven", "CuisinePreference", "PaymentMethod"]:
     df.loc[mask, col] = np.nan
 
 df.to_csv("data.csv", index=False)
-print(f"✅ data.csv generated with {len(df)} rows and {len(df.columns)} columns.")
+print(f"data.csv generated with {len(df)} rows and {len(df.columns)} columns.")
 print(df.head())

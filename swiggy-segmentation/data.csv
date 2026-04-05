@@ -1,0 +1,1201 @@
+CustomerID,Age,City,OrderFrequency,AvgOrderValue,TotalSpend,DaysSinceLastOrder,CuisinePreference,DeviceType,PaymentMethod,RatingGiven,DiscountUsed,PromoCode
+SWGY00001,34,Delhi,24,442.67,9648.59,7,Healthy,Web,Wallet,4.6,0,4
+SWGY00002,34,Mumbai,32,425.84,12724.63,1,South Indian,Android,Cash on Delivery,4.0,1,1
+SWGY00003,35,Chennai,28,665.68,17813.6,7,Biryani,Web,Wallet,3.7,0,0
+SWGY00004,31,Hyderabad,25,670.32,15675.41,5,Healthy,iOS,UPI,4.5,1,7
+SWGY00005,42,Hyderabad,24,718.71,15830.25,3,Healthy,iOS,UPI,2.4,0,5
+SWGY00006,28,Bangalore,28,763.05,19744.23,3,South Indian,Android,Wallet,3.5,1,4
+SWGY00007,26,Delhi,28,887.93,24666.91,4,,iOS,Debit Card,3.3,1,12
+SWGY00008,38,Delhi,21,658.15,13009.39,2,Pizza,Web,Wallet,3.8,1,8
+SWGY00009,37,Kolkata,25,561.48,13655.91,2,Burger,Web,Wallet,2.5,1,12
+SWGY00010,36,Mumbai,20,797.59,15962.76,1,Biryani,Web,Wallet,4.6,0,10
+SWGY00011,31,Mumbai,19,535.42,10560.28,5,Burger,Web,Debit Card,3.7,0,12
+SWGY00012,26,Delhi,29,619.49,16309.83,4,Chinese,Android,Debit Card,4.0,1,10
+SWGY00013,37,Hyderabad,23,439.23,10707.19,2,South Indian,Web,UPI,3.9,1,1
+SWGY00014,38,Hyderabad,19,412.68,8041.4,3,South Indian,Android,Cash on Delivery,4.6,1,9
+SWGY00015,41,Mumbai,18,881.32,14536.85,7,Biryani,iOS,UPI,2.7,1,11
+SWGY00016,33,Hyderabad,29,817.99,25494.1,7,Burger,iOS,Debit Card,3.9,0,7
+SWGY00017,41,Kolkata,29,747.99,23517.51,4,Burger,Android,Debit Card,4.5,1,10
+SWGY00018,32,Hyderabad,34,604.48,18748.04,5,Chinese,Android,Debit Card,3.7,1,13
+SWGY00019,26,Ahmedabad,27,486.65,12553.13,5,Biryani,iOS,Debit Card,3.2,1,9
+SWGY00020,37,Chennai,33,478.22,16747.66,6,South Indian,iOS,Debit Card,3.4,1,12
+SWGY00021,27,Mumbai,32,525.12,17638.23,9,Chinese,Web,Debit Card,3.6,1,8
+SWGY00022,40,Bangalore,32,674.61,20225.54,2,Pizza,Android,Credit Card,3.4,1,0
+SWGY00023,30,Kolkata,29,757.3,20685.01,5,Biryani,iOS,Credit Card,3.7,1,6
+SWGY00024,43,Pune,20,730.1,14223.7,3,Chinese,Android,Wallet,4.7,0,7
+SWGY00025,31,Chennai,22,539.97,11842.5,4,Chinese,iOS,Credit Card,3.4,1,2
+SWGY00026,34,Bangalore,24,877.43,21556.43,6,South Indian,Android,UPI,3.5,1,13
+SWGY00027,33,Hyderabad,26,768.95,19468.51,8,Chinese,Android,Wallet,4.1,1,3
+SWGY00028,26,Pune,24,677.18,16130.47,1,Desserts,iOS,Cash on Delivery,3.7,0,12
+SWGY00029,39,Delhi,21,705.86,15556.72,8,,Web,Debit Card,3.0,0,2
+SWGY00030,29,Delhi,31,609.8,17152.11,7,Desserts,Web,Credit Card,3.8,0,6
+SWGY00031,28,Kolkata,26,523.87,12946.12,1,Burger,Web,UPI,3.7,1,8
+SWGY00032,44,Delhi,19,577.99,11450.33,2,Burger,iOS,Cash on Delivery,4.4,1,2
+SWGY00033,28,Pune,32,778.92,26895.69,3,Chinese,iOS,Debit Card,3.2,1,12
+SWGY00034,42,Pune,24,407.2,9795.55,1,Desserts,Web,Debit Card,4.4,0,5
+SWGY00035,28,Chennai,29,458.04,13368.37,9,South Indian,iOS,Cash on Delivery,3.7,1,7
+SWGY00036,41,Mumbai,25,423.0,9744.2,8,Desserts,iOS,Cash on Delivery,3.1,0,5
+SWGY00037,36,Ahmedabad,32,420.36,13310.18,2,Desserts,Web,Cash on Delivery,3.0,0,1
+SWGY00038,41,Delhi,20,827.73,16662.6,9,Pizza,iOS,UPI,5.0,0,12
+SWGY00039,34,Kolkata,31,751.83,22106.26,7,Pizza,iOS,Wallet,3.7,0,6
+SWGY00040,25,Delhi,34,637.09,20661.27,9,North Indian,Android,Wallet,4.4,0,1
+SWGY00041,42,Chennai,21,448.92,9195.88,6,Burger,Android,Credit Card,2.8,1,1
+SWGY00042,42,Pune,25,645.81,14595.49,6,South Indian,Web,Debit Card,5.0,1,1
+SWGY00043,38,Hyderabad,21,636.74,12895.64,4,Pizza,Android,Credit Card,4.3,0,10
+SWGY00044,39,Delhi,19,486.6,8711.86,2,Desserts,Android,Wallet,3.6,1,14
+SWGY00045,36,Mumbai,23,616.93,13699.76,7,Desserts,iOS,Cash on Delivery,3.6,1,0
+SWGY00046,28,Hyderabad,27,599.25,14949.38,5,North Indian,Android,Debit Card,4.2,0,13
+SWGY00047,27,Chennai,21,707.93,16027.58,6,North Indian,iOS,Wallet,4.2,0,10
+SWGY00048,44,Delhi,29,717.55,21198.37,2,Burger,Android,Debit Card,3.9,1,0
+SWGY00049,36,Hyderabad,19,422.65,8318.04,5,Pizza,Web,Credit Card,3.8,1,13
+SWGY00050,31,Delhi,27,587.31,16774.36,4,South Indian,iOS,Wallet,4.1,1,6
+SWGY00051,35,Kolkata,21,712.93,14966.86,9,South Indian,Android,,2.8,1,14
+SWGY00052,25,Chennai,31,651.57,18529.88,6,Healthy,iOS,Debit Card,3.6,0,12
+SWGY00053,30,Ahmedabad,33,828.24,27534.92,2,Desserts,Web,UPI,2.8,1,13
+SWGY00054,39,Pune,32,729.35,23744.46,1,North Indian,Web,Cash on Delivery,4.2,0,13
+SWGY00055,39,Bangalore,25,481.47,12627.54,5,Desserts,iOS,Credit Card,3.4,0,14
+SWGY00056,43,Pune,31,435.28,13309.38,9,Biryani,Web,Debit Card,2.9,1,13
+SWGY00057,35,Pune,25,721.21,16687.28,6,Burger,Web,Wallet,3.3,1,11
+SWGY00058,26,Hyderabad,33,413.26,13047.69,7,Desserts,Android,Credit Card,,1,4
+SWGY00059,38,Chennai,30,692.89,20217.42,5,Chinese,Web,Debit Card,3.7,0,10
+SWGY00060,26,Delhi,32,870.12,28656.26,6,North Indian,Android,UPI,3.1,0,2
+SWGY00061,28,Bangalore,30,687.74,20924.17,5,Desserts,iOS,Credit Card,2.8,0,0
+SWGY00062,41,Hyderabad,26,594.08,15001.66,9,South Indian,Web,Debit Card,3.8,0,10
+SWGY00063,27,Bangalore,32,721.64,25339.59,6,Burger,iOS,Credit Card,3.5,1,9
+SWGY00064,37,Ahmedabad,30,629.13,19273.07,8,South Indian,Web,Debit Card,3.6,0,5
+SWGY00065,33,Kolkata,18,672.81,11474.09,2,Chinese,Android,Cash on Delivery,3.7,0,10
+SWGY00066,31,Chennai,24,870.73,19233.22,9,North Indian,Web,Debit Card,4.1,1,0
+SWGY00067,39,Hyderabad,26,593.05,14348.8,5,Biryani,iOS,Debit Card,4.3,0,8
+SWGY00068,35,Pune,18,880.6,15045.36,7,Desserts,Web,Debit Card,3.9,0,1
+SWGY00069,44,Mumbai,29,852.68,23049.48,1,Desserts,Android,Wallet,3.6,1,0
+SWGY00070,26,Hyderabad,25,497.9,11667.1,5,Chinese,iOS,Debit Card,3.8,0,14
+SWGY00071,39,Mumbai,28,434.68,11647.93,2,,Android,Cash on Delivery,3.6,0,11
+SWGY00072,38,Pune,34,450.39,14312.89,6,Burger,Web,UPI,2.8,0,6
+SWGY00073,44,Kolkata,25,409.11,11039.38,1,Pizza,Web,Cash on Delivery,4.5,0,5
+SWGY00074,35,Chennai,20,447.22,8193.52,3,Healthy,Android,UPI,4.3,1,5
+SWGY00075,27,Delhi,20,741.5,14902.77,5,Healthy,iOS,Wallet,5.0,0,13
+SWGY00076,41,Hyderabad,18,435.59,7700.19,4,Burger,Android,Wallet,5.0,1,4
+SWGY00077,36,Pune,22,559.49,13496.23,3,North Indian,iOS,Wallet,3.1,0,10
+SWGY00078,39,Hyderabad,27,822.44,20482.82,5,Burger,iOS,UPI,3.6,1,3
+SWGY00079,40,Ahmedabad,24,411.64,9677.44,8,South Indian,iOS,,5.0,1,10
+SWGY00080,29,Kolkata,26,807.23,22958.75,4,Burger,Android,Credit Card,3.8,1,3
+SWGY00081,44,Ahmedabad,24,540.93,13931.28,1,South Indian,iOS,Wallet,3.9,0,2
+SWGY00082,30,Bangalore,26,459.08,12693.07,7,Healthy,Android,UPI,2.9,0,9
+SWGY00083,43,Chennai,25,748.37,17803.32,8,Pizza,Android,Cash on Delivery,3.9,0,7
+SWGY00084,29,Bangalore,29,714.47,19355.85,3,Pizza,Android,,5.0,1,6
+SWGY00085,27,Hyderabad,19,838.74,16473.48,6,Chinese,Web,Debit Card,4.6,0,8
+SWGY00086,25,Chennai,18,767.54,15002.06,2,Burger,Web,Cash on Delivery,3.4,0,0
+SWGY00087,30,Kolkata,33,801.74,26757.8,7,South Indian,Web,UPI,3.6,0,6
+SWGY00088,39,Kolkata,22,541.02,12072.85,8,Chinese,iOS,Credit Card,3.1,0,9
+SWGY00089,26,Pune,20,488.72,9344.28,6,Burger,Web,Credit Card,3.3,1,3
+SWGY00090,27,Hyderabad,29,775.31,23695.77,6,Pizza,Web,Credit Card,2.7,1,6
+SWGY00091,41,Bangalore,25,803.42,18828.26,5,Healthy,Web,Debit Card,3.7,0,12
+SWGY00092,36,Ahmedabad,20,895.25,17273.64,8,Chinese,iOS,Cash on Delivery,4.7,0,11
+SWGY00093,42,Delhi,18,606.31,10750.81,1,South Indian,Android,Wallet,4.0,0,0
+SWGY00094,39,Mumbai,20,586.01,11738.02,4,Pizza,Web,,4.6,1,4
+SWGY00095,36,Delhi,22,788.21,16447.19,4,Healthy,Android,Credit Card,4.4,0,2
+SWGY00096,40,Bangalore,32,570.4,16846.79,3,Burger,Android,Debit Card,3.5,1,4
+SWGY00097,32,Bangalore,31,865.38,27420.25,3,Chinese,Android,Credit Card,3.3,1,3
+SWGY00098,38,Kolkata,20,829.21,15883.05,4,South Indian,Android,UPI,3.4,0,1
+SWGY00099,41,Delhi,18,614.5,11240.66,1,Healthy,Web,Cash on Delivery,2.8,0,10
+SWGY00100,32,Kolkata,22,775.44,15880.3,2,Burger,iOS,Debit Card,3.8,0,3
+SWGY00101,39,Kolkata,31,777.27,24004.53,9,North Indian,Web,Credit Card,2.1,1,2
+SWGY00102,38,Ahmedabad,24,451.56,10908.12,2,Burger,iOS,Debit Card,4.2,1,12
+SWGY00103,42,Chennai,26,851.28,20149.27,5,Pizza,Web,UPI,3.8,0,0
+SWGY00104,44,Mumbai,32,652.63,20201.57,9,Chinese,Web,UPI,4.1,1,11
+SWGY00105,31,Delhi,32,813.23,24120.57,9,Biryani,Android,Cash on Delivery,4.4,0,9
+SWGY00106,27,Chennai,27,560.02,13800.26,8,Burger,iOS,Debit Card,3.9,0,7
+SWGY00107,36,Pune,30,847.76,27925.07,1,Desserts,Web,Credit Card,4.8,1,14
+SWGY00108,27,Delhi,24,594.6,13763.4,1,Biryani,iOS,Credit Card,4.2,1,4
+SWGY00109,44,Chennai,34,405.42,14638.52,9,Biryani,iOS,Wallet,3.3,1,3
+SWGY00110,38,Kolkata,21,852.69,17027.8,8,Chinese,Web,Credit Card,3.7,1,9
+SWGY00111,39,Bangalore,22,445.64,10160.05,9,Chinese,iOS,Cash on Delivery,2.4,0,11
+SWGY00112,38,Ahmedabad,24,559.66,14130.83,7,South Indian,Web,UPI,3.3,0,4
+SWGY00113,31,Mumbai,30,875.03,26753.05,3,Pizza,Web,Credit Card,3.6,0,3
+SWGY00114,41,Chennai,32,875.3,27850.49,3,South Indian,Android,Wallet,4.1,1,2
+SWGY00115,36,Bangalore,28,686.72,18889.1,2,North Indian,Android,Cash on Delivery,3.3,0,4
+SWGY00116,44,Delhi,21,715.92,14579.86,5,Burger,iOS,Cash on Delivery,3.1,1,3
+SWGY00117,28,Chennai,30,624.22,20335.41,3,Chinese,Android,Cash on Delivery,2.7,1,14
+SWGY00118,33,Hyderabad,24,546.61,13985.98,6,Healthy,iOS,Cash on Delivery,,1,0
+SWGY00119,30,Bangalore,19,564.33,11719.55,2,Chinese,Web,Cash on Delivery,5.0,0,11
+SWGY00120,40,Pune,27,736.26,18385.28,3,Chinese,Android,Cash on Delivery,4.0,1,2
+SWGY00121,26,Bangalore,30,776.19,24360.8,5,Chinese,Web,UPI,4.4,1,9
+SWGY00122,32,Mumbai,23,795.79,19907.76,1,Chinese,Android,UPI,3.3,1,14
+SWGY00123,35,Pune,29,794.81,21579.98,1,Desserts,Android,Wallet,2.9,1,9
+SWGY00124,37,Ahmedabad,29,445.6,11802.1,9,North Indian,Android,Credit Card,3.1,1,7
+SWGY00125,41,Mumbai,28,647.21,18995.8,7,Healthy,Web,Debit Card,3.7,1,6
+SWGY00126,32,Delhi,24,428.78,10443.98,1,Burger,iOS,UPI,2.6,1,1
+SWGY00127,42,Pune,18,674.76,12976.11,8,Biryani,Android,Debit Card,3.2,1,0
+SWGY00128,42,Chennai,18,620.77,10368.75,3,Desserts,Web,Wallet,3.4,1,2
+SWGY00129,38,Hyderabad,30,843.85,26810.53,8,Pizza,iOS,Credit Card,3.0,1,4
+SWGY00130,39,Mumbai,26,575.46,14069.05,5,Desserts,iOS,UPI,2.5,1,9
+SWGY00131,30,Hyderabad,20,458.53,8553.77,1,Biryani,Android,UPI,4.0,1,14
+SWGY00132,35,Delhi,24,471.5,10556.07,7,Biryani,Web,Credit Card,3.8,0,10
+SWGY00133,37,Delhi,23,780.76,19087.16,5,Pizza,Web,Credit Card,4.3,0,11
+SWGY00134,25,Ahmedabad,25,709.11,18313.44,6,Desserts,iOS,Debit Card,3.1,1,0
+SWGY00135,30,Delhi,26,450.56,11768.64,6,Biryani,Web,Debit Card,4.3,1,2
+SWGY00136,33,Bangalore,22,442.05,9450.6,8,Burger,iOS,Credit Card,4.7,1,2
+SWGY00137,32,Bangalore,18,750.48,14527.82,9,Desserts,iOS,UPI,4.0,0,4
+SWGY00138,35,Ahmedabad,27,436.38,11528.85,2,Desserts,iOS,Cash on Delivery,,0,2
+SWGY00139,43,Bangalore,29,810.93,25006.06,9,Pizza,Android,Wallet,3.9,0,12
+SWGY00140,33,Chennai,32,753.12,23806.51,9,Healthy,Web,Wallet,3.4,1,8
+SWGY00141,41,Kolkata,26,440.67,11175.55,7,Healthy,Android,Debit Card,3.3,1,0
+SWGY00142,36,Hyderabad,34,442.42,14929.97,1,Chinese,iOS,Credit Card,4.2,1,3
+SWGY00143,38,Hyderabad,34,893.32,29166.33,7,Biryani,Web,UPI,3.7,1,12
+SWGY00144,39,Chennai,29,587.14,17870.13,5,Chinese,Web,UPI,4.5,0,12
+SWGY00145,40,Kolkata,24,585.32,14055.35,6,Pizza,iOS,Debit Card,3.5,1,9
+SWGY00146,44,Pune,19,806.4,14501.01,7,North Indian,Web,Debit Card,3.6,0,9
+SWGY00147,25,Ahmedabad,20,873.62,18868.8,5,Desserts,iOS,Cash on Delivery,3.5,0,3
+SWGY00148,34,Ahmedabad,34,893.0,29656.96,7,Burger,iOS,Wallet,3.1,1,0
+SWGY00149,32,Delhi,22,776.69,17236.0,9,South Indian,iOS,Wallet,4.3,0,13
+SWGY00150,42,Hyderabad,34,588.13,21622.01,3,South Indian,iOS,Wallet,5.0,0,1
+SWGY00151,25,Hyderabad,34,441.75,15392.71,8,Pizza,Web,Debit Card,3.6,0,10
+SWGY00152,26,Delhi,34,788.57,24757.19,2,South Indian,Android,Cash on Delivery,3.4,0,0
+SWGY00153,25,Pune,19,679.2,14040.03,7,Chinese,Web,Credit Card,3.4,1,5
+SWGY00154,25,Mumbai,19,612.11,11927.16,2,Pizza,Android,Debit Card,3.4,1,2
+SWGY00155,33,Hyderabad,22,853.18,18150.14,4,Desserts,Web,Cash on Delivery,4.8,0,6
+SWGY00156,37,Hyderabad,18,455.6,7609.13,7,Chinese,iOS,Debit Card,3.4,1,4
+SWGY00157,25,Mumbai,18,646.31,12317.74,3,Healthy,Web,Credit Card,3.4,0,8
+SWGY00158,37,Delhi,19,405.68,7892.96,2,South Indian,Web,Credit Card,3.1,1,6
+SWGY00159,44,Mumbai,29,634.33,18518.69,7,Biryani,Web,Cash on Delivery,4.0,1,3
+SWGY00160,31,Hyderabad,23,428.15,10623.26,1,Desserts,iOS,UPI,3.8,1,4
+SWGY00161,26,Delhi,21,459.41,10204.44,8,Burger,Android,Credit Card,3.1,1,4
+SWGY00162,30,Mumbai,28,458.76,11950.49,3,North Indian,Web,Credit Card,3.3,1,10
+SWGY00163,31,Pune,34,724.61,23708.87,2,Healthy,iOS,Credit Card,4.7,0,14
+SWGY00164,38,Delhi,23,773.02,16885.17,3,North Indian,Android,Credit Card,3.8,1,4
+SWGY00165,42,Hyderabad,22,691.68,15959.49,5,Healthy,iOS,UPI,3.9,0,9
+SWGY00166,39,Chennai,19,881.09,15178.85,8,Burger,Android,Wallet,3.9,0,8
+SWGY00167,26,Ahmedabad,23,587.44,13699.87,7,Biryani,iOS,Wallet,4.6,1,9
+SWGY00168,34,Hyderabad,28,542.86,15997.84,7,Healthy,iOS,Credit Card,3.2,0,2
+SWGY00169,36,Bangalore,33,834.3,29606.5,7,South Indian,iOS,UPI,3.6,1,5
+SWGY00170,41,Ahmedabad,33,511.8,16355.9,8,Burger,iOS,Debit Card,3.7,0,7
+SWGY00171,32,Hyderabad,18,881.61,16888.61,1,Biryani,iOS,UPI,2.8,0,10
+SWGY00172,35,Ahmedabad,26,406.08,9735.82,4,North Indian,Web,Cash on Delivery,3.3,1,8
+SWGY00173,27,Kolkata,23,884.94,21763.92,6,,Web,Debit Card,,1,12
+SWGY00174,30,Hyderabad,33,421.58,12875.65,9,South Indian,Android,Wallet,4.3,1,14
+SWGY00175,33,Delhi,20,845.57,16564.03,2,Burger,Web,Wallet,4.4,1,6
+SWGY00176,30,Delhi,21,663.85,14769.77,1,Chinese,iOS,UPI,3.4,0,11
+SWGY00177,33,Kolkata,20,896.48,16674.28,2,Chinese,iOS,Wallet,3.5,1,2
+SWGY00178,31,Pune,24,436.9,9917.77,7,North Indian,Web,UPI,2.7,0,0
+SWGY00179,33,Kolkata,26,676.93,18382.44,3,Pizza,Android,UPI,4.4,0,3
+SWGY00180,42,Kolkata,18,884.65,16624.48,2,Desserts,Android,UPI,4.5,0,12
+SWGY00181,36,Ahmedabad,25,661.55,17005.6,7,Chinese,Android,UPI,4.5,0,5
+SWGY00182,32,Mumbai,24,714.7,17818.13,2,Desserts,Web,UPI,4.8,0,2
+SWGY00183,32,Delhi,25,747.87,18856.62,3,Desserts,iOS,Cash on Delivery,4.1,0,13
+SWGY00184,42,Mumbai,18,627.27,10730.39,7,North Indian,Android,Cash on Delivery,4.7,1,0
+SWGY00185,44,Kolkata,28,713.78,19369.03,4,South Indian,Android,Cash on Delivery,3.7,0,5
+SWGY00186,39,Pune,27,692.16,17498.17,1,North Indian,Android,UPI,2.7,0,13
+SWGY00187,31,Delhi,20,850.58,18401.26,5,Pizza,iOS,Wallet,4.3,0,0
+SWGY00188,35,Hyderabad,24,422.72,10314.56,9,,iOS,Debit Card,2.7,1,8
+SWGY00189,44,Hyderabad,33,540.48,17482.21,8,,Android,Cash on Delivery,3.9,1,10
+SWGY00190,40,Hyderabad,33,875.21,28662.32,9,Healthy,iOS,Credit Card,4.4,0,13
+SWGY00191,28,Ahmedabad,34,845.13,31304.98,9,South Indian,Android,Credit Card,4.0,1,11
+SWGY00192,30,Bangalore,19,627.83,11101.72,7,,Web,UPI,5.0,0,0
+SWGY00193,27,Kolkata,18,710.07,13001.62,4,Biryani,Android,Debit Card,2.6,1,12
+SWGY00194,33,Bangalore,33,538.69,17797.73,5,Pizza,Web,Cash on Delivery,3.8,0,5
+SWGY00195,34,Chennai,29,494.06,14647.13,1,South Indian,iOS,UPI,3.8,1,0
+SWGY00196,38,Ahmedabad,22,631.85,12560.96,1,North Indian,Android,Wallet,3.0,1,11
+SWGY00197,35,Hyderabad,22,576.68,13631.09,3,Biryani,iOS,Debit Card,3.1,1,6
+SWGY00198,42,Delhi,26,691.83,19542.08,8,Healthy,Android,Wallet,3.3,0,2
+SWGY00199,36,Ahmedabad,26,438.87,11559.19,2,Desserts,Web,Wallet,3.1,0,5
+SWGY00200,36,Delhi,20,887.2,18441.82,4,South Indian,iOS,Credit Card,3.7,0,6
+SWGY00201,37,Mumbai,33,893.11,31962.9,2,South Indian,iOS,Cash on Delivery,3.4,1,0
+SWGY00202,37,Mumbai,33,749.08,25744.24,5,Desserts,Android,UPI,4.0,1,0
+SWGY00203,43,Delhi,20,668.05,12432.48,9,North Indian,iOS,Wallet,4.2,0,12
+SWGY00204,43,Hyderabad,18,554.76,10138.11,1,Biryani,Web,Wallet,4.1,1,4
+SWGY00205,38,Bangalore,28,806.9,23075.34,5,Chinese,Web,UPI,,0,5
+SWGY00206,28,Kolkata,34,742.37,24857.44,9,Pizza,Android,Debit Card,4.0,0,14
+SWGY00207,37,Ahmedabad,25,481.31,12601.72,1,Healthy,Android,UPI,4.4,0,14
+SWGY00208,32,Ahmedabad,21,855.46,19525.39,9,North Indian,iOS,UPI,4.1,0,8
+SWGY00209,43,Hyderabad,23,811.27,20247.33,8,Burger,Web,Cash on Delivery,4.9,1,13
+SWGY00210,36,Kolkata,25,874.9,21657.45,4,Biryani,iOS,Credit Card,4.4,1,0
+SWGY00211,42,Mumbai,20,762.86,14077.01,5,Healthy,Web,Wallet,4.8,1,12
+SWGY00212,30,Bangalore,33,706.71,25582.78,5,Chinese,Web,Credit Card,2.3,0,3
+SWGY00213,42,Kolkata,20,609.12,13008.15,6,South Indian,Android,Debit Card,3.9,1,9
+SWGY00214,43,Mumbai,31,866.36,24841.18,7,Burger,iOS,Wallet,3.6,0,7
+SWGY00215,29,Kolkata,19,833.03,17159.79,8,South Indian,Web,Credit Card,3.7,0,9
+SWGY00216,33,Chennai,20,422.61,9077.47,8,North Indian,Android,Debit Card,3.3,0,8
+SWGY00217,27,Ahmedabad,33,413.18,13686.43,2,Healthy,Web,Cash on Delivery,4.0,0,14
+SWGY00218,34,Chennai,26,588.23,15573.22,9,Desserts,Android,Debit Card,2.7,0,12
+SWGY00219,43,Kolkata,21,805.28,16569.22,7,North Indian,Android,Credit Card,4.0,0,2
+SWGY00220,27,Ahmedabad,18,893.64,14653.11,4,Healthy,Android,UPI,3.3,1,10
+SWGY00221,39,Bangalore,21,475.21,9650.45,4,Burger,iOS,Wallet,3.5,1,1
+SWGY00222,25,Hyderabad,18,697.07,13307.17,8,Pizza,Android,Cash on Delivery,4.1,1,3
+SWGY00223,31,Chennai,31,590.45,16490.38,4,North Indian,Android,Credit Card,3.8,1,1
+SWGY00224,36,Hyderabad,33,884.96,28231.1,6,Burger,Web,Cash on Delivery,4.4,0,0
+SWGY00225,41,Mumbai,25,821.06,20108.44,5,South Indian,Android,Debit Card,3.2,0,11
+SWGY00226,44,Mumbai,24,819.16,19806.98,3,Burger,Web,Credit Card,3.8,1,2
+SWGY00227,29,Pune,20,634.35,13752.27,2,Biryani,Web,UPI,4.3,1,6
+SWGY00228,28,Mumbai,34,607.41,20017.28,9,South Indian,iOS,UPI,4.0,1,12
+SWGY00229,36,Mumbai,18,536.7,9364.96,9,Burger,Android,UPI,4.1,1,12
+SWGY00230,44,Ahmedabad,33,428.19,14801.38,1,Chinese,Android,UPI,4.5,1,0
+SWGY00231,42,Bangalore,29,832.36,23907.8,3,,Web,Wallet,3.6,1,1
+SWGY00232,41,Mumbai,31,806.45,23622.99,8,Burger,iOS,Cash on Delivery,3.4,1,0
+SWGY00233,43,Delhi,23,899.86,20499.88,6,Burger,Android,Credit Card,4.1,1,7
+SWGY00234,33,Bangalore,23,898.32,19177.25,5,Chinese,iOS,UPI,3.7,0,4
+SWGY00235,28,Delhi,30,677.72,19015.57,5,Desserts,Web,Wallet,,0,7
+SWGY00236,26,Delhi,25,784.49,19605.94,6,Desserts,Android,UPI,4.0,0,2
+SWGY00237,28,Hyderabad,19,872.38,16306.51,7,Chinese,iOS,UPI,3.4,0,12
+SWGY00238,26,Kolkata,18,824.82,16078.66,1,Chinese,Android,Debit Card,4.0,1,11
+SWGY00239,39,Delhi,32,523.67,16296.38,9,South Indian,Android,Credit Card,3.3,0,6
+SWGY00240,26,Hyderabad,18,625.27,11436.3,3,Desserts,iOS,Cash on Delivery,4.4,1,7
+SWGY00241,28,Mumbai,22,464.58,10491.12,4,North Indian,Android,Debit Card,3.0,0,14
+SWGY00242,30,Delhi,33,877.03,26123.45,1,Pizza,Web,Debit Card,4.5,1,5
+SWGY00243,31,Kolkata,21,703.09,15247.75,3,Biryani,Android,Cash on Delivery,4.0,1,12
+SWGY00244,34,Pune,20,514.32,9624.06,2,North Indian,Android,UPI,3.7,0,12
+SWGY00245,43,Chennai,34,735.85,27326.01,2,Biryani,iOS,UPI,,0,6
+SWGY00246,43,Hyderabad,34,709.06,22414.16,1,North Indian,iOS,Credit Card,4.1,1,13
+SWGY00247,36,Pune,29,579.08,16506.61,8,Burger,iOS,UPI,4.6,1,11
+SWGY00248,27,Hyderabad,31,456.78,12985.84,3,Pizza,Android,Debit Card,4.6,1,1
+SWGY00249,37,Chennai,23,735.79,18604.82,3,Healthy,iOS,Debit Card,4.0,0,7
+SWGY00250,42,Kolkata,20,660.15,13208.87,6,Desserts,Android,Debit Card,3.3,0,4
+SWGY00251,32,Bangalore,26,786.16,20830.08,8,Pizza,Web,Cash on Delivery,3.5,1,6
+SWGY00252,39,Chennai,22,660.08,13264.43,9,North Indian,Web,UPI,3.8,0,0
+SWGY00253,25,Ahmedabad,34,826.09,29491.22,9,Biryani,Android,UPI,4.4,1,4
+SWGY00254,27,Pune,31,675.95,19738.8,4,,Android,UPI,3.5,0,0
+SWGY00255,32,Delhi,20,680.47,14692.83,5,Burger,Web,UPI,3.6,0,11
+SWGY00256,28,Mumbai,18,838.33,14200.0,2,North Indian,Web,Credit Card,,0,12
+SWGY00257,40,Ahmedabad,18,601.74,10161.29,9,Burger,Android,Credit Card,3.7,0,7
+SWGY00258,34,Delhi,20,467.01,8474.41,8,Pizza,Web,Debit Card,,0,14
+SWGY00259,36,Delhi,27,414.39,11126.06,3,South Indian,Web,,4.3,1,3
+SWGY00260,38,Hyderabad,20,777.57,15753.05,9,Burger,Android,Cash on Delivery,3.8,1,3
+SWGY00261,38,Chennai,25,710.15,16211.8,3,Healthy,iOS,Wallet,3.0,0,1
+SWGY00262,26,Bangalore,31,752.04,24597.92,9,Healthy,iOS,Debit Card,4.4,1,4
+SWGY00263,29,Pune,32,506.48,16056.01,2,Desserts,Web,UPI,3.4,1,0
+SWGY00264,29,Delhi,19,468.19,8938.92,9,Healthy,Android,Debit Card,3.8,0,8
+SWGY00265,30,Hyderabad,27,407.27,10866.07,8,Burger,Web,Debit Card,3.8,1,4
+SWGY00266,37,Pune,19,575.29,10713.64,9,Chinese,Web,Credit Card,3.9,0,5
+SWGY00267,33,Chennai,34,694.96,23910.44,5,Desserts,Android,,2.5,1,1
+SWGY00268,39,Bangalore,25,596.12,13875.46,2,Desserts,iOS,Cash on Delivery,3.6,1,9
+SWGY00269,38,Ahmedabad,18,618.74,10428.78,8,Burger,Web,Cash on Delivery,4.5,1,9
+SWGY00270,31,Chennai,26,852.08,23757.07,6,Pizza,Web,Cash on Delivery,4.6,1,0
+SWGY00271,44,Mumbai,28,574.13,17509.89,8,South Indian,iOS,Debit Card,3.2,1,3
+SWGY00272,26,Chennai,33,656.99,21131.47,5,Healthy,Android,Cash on Delivery,,1,6
+SWGY00273,31,Delhi,24,791.83,18132.49,2,South Indian,Android,Cash on Delivery,3.3,1,5
+SWGY00274,30,Bangalore,27,598.27,16618.54,6,Healthy,Android,Cash on Delivery,3.6,0,9
+SWGY00275,41,Chennai,20,711.04,13961.29,5,Chinese,Android,Credit Card,3.6,0,0
+SWGY00276,26,Delhi,30,831.18,22568.51,5,Pizza,Android,UPI,3.9,0,0
+SWGY00277,27,Delhi,24,874.76,19550.48,1,Burger,Web,Credit Card,4.4,0,7
+SWGY00278,29,Bangalore,21,473.54,10373.81,2,South Indian,Web,UPI,4.0,1,3
+SWGY00279,29,Chennai,30,863.29,26722.0,8,,iOS,Credit Card,3.7,1,4
+SWGY00280,25,Chennai,18,646.06,10529.16,3,Burger,iOS,UPI,,1,12
+SWGY00281,32,Hyderabad,25,529.12,12492.5,3,Pizza,iOS,Cash on Delivery,3.3,0,6
+SWGY00282,36,Pune,31,629.57,18466.9,8,Pizza,iOS,Wallet,3.8,0,7
+SWGY00283,28,Hyderabad,33,890.02,30380.25,8,Desserts,Android,Cash on Delivery,4.4,0,14
+SWGY00284,37,Chennai,31,646.31,18111.0,2,Healthy,Android,Wallet,4.1,1,9
+SWGY00285,39,Ahmedabad,29,564.38,15071.0,8,Chinese,iOS,Cash on Delivery,3.5,0,6
+SWGY00286,35,Chennai,32,716.7,24310.09,1,Desserts,Web,Credit Card,2.9,1,1
+SWGY00287,34,Mumbai,19,520.07,9246.1,6,Burger,Android,Wallet,4.0,0,13
+SWGY00288,27,Delhi,19,437.93,8574.89,8,Desserts,Android,Cash on Delivery,2.9,1,14
+SWGY00289,38,Kolkata,34,464.44,14964.09,3,North Indian,Web,Debit Card,3.7,0,3
+SWGY00290,40,Chennai,27,464.02,11524.93,8,Burger,Web,Wallet,4.5,1,9
+SWGY00291,34,Mumbai,23,475.95,10384.59,1,Healthy,Web,UPI,,0,11
+SWGY00292,34,Mumbai,32,469.41,15688.98,9,Pizza,Web,Credit Card,2.6,0,0
+SWGY00293,36,Pune,28,720.44,21607.29,9,North Indian,Web,Cash on Delivery,3.9,1,9
+SWGY00294,33,Bangalore,22,490.94,11514.0,5,South Indian,iOS,Cash on Delivery,3.6,1,8
+SWGY00295,25,Chennai,18,572.83,10098.98,4,Healthy,Web,UPI,3.0,0,2
+SWGY00296,29,Bangalore,25,848.39,21922.87,6,Burger,Android,Cash on Delivery,4.0,1,11
+SWGY00297,44,Ahmedabad,29,636.98,17382.51,7,Chinese,Web,Cash on Delivery,3.5,0,2
+SWGY00298,32,Kolkata,29,733.78,20399.24,5,North Indian,iOS,UPI,3.5,1,9
+SWGY00299,35,Mumbai,22,486.16,11543.32,9,Chinese,Android,UPI,3.9,0,8
+SWGY00300,36,Delhi,24,496.14,10747.69,3,Desserts,Web,Debit Card,3.4,1,9
+SWGY00301,27,Delhi,10,284.34,2899.24,19,North Indian,Web,Debit Card,3.9,0,2
+SWGY00302,32,Bangalore,18,332.4,5424.81,10,Chinese,Web,UPI,3.4,0,7
+SWGY00303,23,Mumbai,15,231.78,3381.94,7,South Indian,Android,Wallet,3.5,0,1
+SWGY00304,27,Pune,13,237.17,3226.72,15,Biryani,Web,Wallet,4.4,1,13
+SWGY00305,22,Bangalore,18,310.84,5953.68,9,Burger,iOS,Wallet,,0,12
+SWGY00306,28,Kolkata,14,383.65,5170.37,17,Burger,iOS,Credit Card,2.8,1,2
+SWGY00307,21,Bangalore,14,347.26,5152.04,19,Healthy,Web,Debit Card,4.2,1,1
+SWGY00308,21,Mumbai,14,260.29,3984.9,18,North Indian,Android,Wallet,4.6,1,0
+SWGY00309,32,Chennai,10,296.19,3173.32,17,Chinese,Android,Wallet,4.7,0,1
+SWGY00310,34,Pune,10,226.08,2087.91,19,Desserts,iOS,Wallet,4.1,1,7
+SWGY00311,31,Mumbai,17,200.15,3565.69,11,Burger,iOS,,3.2,1,8
+SWGY00312,23,Pune,17,391.33,6412.64,6,Burger,Android,Cash on Delivery,4.2,1,12
+SWGY00313,27,Hyderabad,15,251.65,4143.56,10,Desserts,Android,Credit Card,3.3,0,1
+SWGY00314,28,Hyderabad,13,228.0,2955.28,17,South Indian,iOS,Cash on Delivery,3.6,1,6
+SWGY00315,24,Delhi,11,366.74,3729.48,10,Chinese,Web,Debit Card,4.0,1,14
+SWGY00316,37,Pune,11,346.87,3987.46,15,Burger,Web,Cash on Delivery,3.3,1,4
+SWGY00317,30,Kolkata,18,350.96,6093.68,7,Healthy,Android,Credit Card,3.1,1,2
+SWGY00318,34,Bangalore,14,241.8,3721.77,10,Burger,Web,Wallet,4.1,0,8
+SWGY00319,28,Hyderabad,13,242.81,3459.48,14,Pizza,Android,Wallet,4.9,0,14
+SWGY00320,36,Bangalore,19,239.62,4694.88,14,Biryani,iOS,UPI,4.5,1,5
+SWGY00321,31,Bangalore,10,226.91,2101.14,18,South Indian,iOS,UPI,4.2,1,10
+SWGY00322,26,Kolkata,16,357.05,5926.22,9,North Indian,Android,Credit Card,4.4,1,0
+SWGY00323,29,Mumbai,12,408.96,4508.13,16,Chinese,iOS,Wallet,4.2,1,4
+SWGY00324,29,Bangalore,15,375.57,5103.22,6,Desserts,Web,Cash on Delivery,4.1,0,6
+SWGY00325,32,Pune,14,393.87,5870.28,13,Healthy,iOS,Cash on Delivery,4.3,0,3
+SWGY00326,30,Kolkata,14,289.3,3815.03,12,South Indian,iOS,Credit Card,3.0,0,7
+SWGY00327,32,Hyderabad,14,356.6,4871.62,7,Pizza,Web,UPI,3.9,0,9
+SWGY00328,27,Chennai,10,275.64,3017.45,12,Pizza,Web,Cash on Delivery,3.8,1,4
+SWGY00329,27,Bangalore,10,321.89,3113.82,18,Desserts,Android,Debit Card,3.8,1,8
+SWGY00330,23,Delhi,12,310.04,3569.07,13,Biryani,iOS,Credit Card,3.5,0,8
+SWGY00331,34,Kolkata,19,227.76,4689.38,18,Pizza,Android,Debit Card,4.1,0,8
+SWGY00332,30,Mumbai,13,284.51,3410.71,19,Desserts,Android,Debit Card,3.3,1,0
+SWGY00333,30,Ahmedabad,14,440.23,6483.22,7,Biryani,Web,UPI,3.5,1,1
+SWGY00334,20,Hyderabad,11,247.12,2983.62,7,South Indian,Android,Wallet,3.4,1,2
+SWGY00335,36,Hyderabad,17,216.13,3969.04,6,Chinese,Android,Credit Card,4.3,1,13
+SWGY00336,34,Ahmedabad,11,293.02,3320.96,12,South Indian,iOS,Wallet,3.8,1,3
+SWGY00337,25,Pune,18,393.39,6817.71,14,Desserts,Android,Cash on Delivery,3.5,0,9
+SWGY00338,34,Chennai,11,337.18,3526.74,5,Chinese,Android,Cash on Delivery,3.6,0,8
+SWGY00339,28,Hyderabad,18,363.86,6967.73,12,Desserts,Android,Credit Card,3.8,1,9
+SWGY00340,33,Hyderabad,16,231.22,3980.51,11,South Indian,iOS,UPI,4.8,1,12
+SWGY00341,37,Mumbai,17,347.12,5930.99,18,Burger,Web,Cash on Delivery,3.1,0,5
+SWGY00342,36,Hyderabad,11,267.35,2790.43,11,Burger,iOS,,4.2,1,0
+SWGY00343,37,Kolkata,16,405.26,5982.24,7,South Indian,Web,Wallet,4.1,0,11
+SWGY00344,24,Pune,15,349.91,4815.31,5,Pizza,Web,Cash on Delivery,3.3,0,8
+SWGY00345,28,Chennai,13,233.69,3171.1,8,Pizza,Web,UPI,4.7,0,5
+SWGY00346,30,Delhi,16,197.45,3108.67,13,Chinese,iOS,Cash on Delivery,4.1,0,3
+SWGY00347,20,Chennai,13,191.51,2691.48,9,Chinese,iOS,Cash on Delivery,3.5,1,13
+SWGY00348,37,Pune,11,280.28,3230.87,5,Burger,Web,Debit Card,2.7,1,3
+SWGY00349,25,Kolkata,19,251.78,4488.43,19,Biryani,iOS,UPI,3.9,0,2
+SWGY00350,21,Pune,16,354.44,5800.16,9,South Indian,Android,Cash on Delivery,3.8,1,6
+SWGY00351,34,Mumbai,17,314.82,5282.91,17,Biryani,Web,UPI,3.2,1,2
+SWGY00352,33,Delhi,11,251.83,2812.87,12,Chinese,Web,UPI,3.2,1,1
+SWGY00353,24,Chennai,14,220.29,3230.97,12,Biryani,Web,Cash on Delivery,4.3,1,9
+SWGY00354,25,Bangalore,10,214.34,2274.7,9,Desserts,Web,Cash on Delivery,2.6,0,7
+SWGY00355,25,Chennai,16,413.46,7070.12,16,North Indian,Android,UPI,4.0,1,3
+SWGY00356,37,Mumbai,17,245.74,3972.01,13,Burger,iOS,Wallet,3.7,0,7
+SWGY00357,33,Delhi,15,355.96,4838.71,19,Burger,Android,Wallet,4.1,0,0
+SWGY00358,29,Kolkata,14,398.89,5851.66,5,Desserts,iOS,UPI,3.6,1,14
+SWGY00359,33,Pune,15,345.8,4778.65,8,Chinese,Android,UPI,4.0,0,4
+SWGY00360,32,Pune,11,412.08,4365.12,7,South Indian,Web,Wallet,3.4,1,12
+SWGY00361,22,Kolkata,10,285.95,2575.7,6,South Indian,Android,Wallet,3.8,1,8
+SWGY00362,25,Delhi,16,438.18,7265.61,19,Pizza,Android,Debit Card,4.1,0,0
+SWGY00363,27,Kolkata,16,215.95,3225.16,12,Healthy,Web,Wallet,3.9,1,10
+SWGY00364,31,Hyderabad,19,207.58,4066.51,11,Desserts,iOS,Wallet,4.0,0,12
+SWGY00365,32,Chennai,19,357.85,7467.77,13,Healthy,iOS,Credit Card,3.2,0,3
+SWGY00366,30,Mumbai,11,434.56,4371.66,6,Healthy,Web,Cash on Delivery,3.4,1,5
+SWGY00367,31,Kolkata,11,398.4,4011.7,18,South Indian,Web,Debit Card,3.5,1,9
+SWGY00368,20,Mumbai,10,200.63,1942.28,18,Chinese,Web,,3.6,1,7
+SWGY00369,36,Hyderabad,19,255.43,5208.78,8,Burger,Web,UPI,4.6,0,13
+SWGY00370,35,Pune,17,431.19,6913.12,18,South Indian,Web,Credit Card,3.6,1,2
+SWGY00371,30,Kolkata,17,248.33,4103.65,19,Desserts,Android,Cash on Delivery,3.1,0,4
+SWGY00372,32,Delhi,10,390.92,3571.8,10,Desserts,iOS,Debit Card,4.1,0,6
+SWGY00373,37,Pune,17,402.79,7207.74,15,Burger,Web,Wallet,4.6,1,0
+SWGY00374,30,Pune,18,313.77,5544.32,7,Chinese,iOS,Wallet,3.0,1,14
+SWGY00375,31,Delhi,13,284.31,3887.73,12,Chinese,Web,Wallet,5.0,1,6
+SWGY00376,25,Chennai,10,301.53,3258.74,7,Chinese,Android,Cash on Delivery,4.0,0,12
+SWGY00377,28,Chennai,10,241.28,2283.85,18,Healthy,Android,Debit Card,4.4,1,11
+SWGY00378,35,Kolkata,12,420.14,5351.58,16,North Indian,Android,Cash on Delivery,4.7,0,10
+SWGY00379,23,Pune,14,301.67,3850.92,17,South Indian,Android,UPI,4.4,1,7
+SWGY00380,22,Kolkata,14,418.26,6322.8,17,Chinese,iOS,,3.7,1,7
+SWGY00381,35,Chennai,18,208.54,3866.86,6,Pizza,Android,Credit Card,4.5,0,8
+SWGY00382,31,Bangalore,19,446.83,9125.28,17,Chinese,iOS,UPI,4.0,0,5
+SWGY00383,30,Hyderabad,11,299.68,2966.99,17,Chinese,Web,Debit Card,4.5,1,11
+SWGY00384,24,Kolkata,11,192.91,1981.61,7,Burger,Web,Debit Card,4.5,1,5
+SWGY00385,37,Kolkata,15,190.27,2791.06,15,Biryani,Android,Debit Card,3.1,1,1
+SWGY00386,25,Bangalore,18,381.48,6701.09,10,Burger,iOS,Wallet,4.3,1,2
+SWGY00387,37,Chennai,10,357.94,3383.77,6,Pizza,Web,Wallet,3.7,1,3
+SWGY00388,25,Kolkata,18,396.58,6969.34,12,South Indian,Web,Debit Card,3.9,0,3
+SWGY00389,23,Mumbai,18,208.45,3473.57,5,Pizza,Web,UPI,3.9,0,7
+SWGY00390,31,Chennai,18,189.6,3353.33,11,Biryani,Web,UPI,3.9,0,13
+SWGY00391,21,Chennai,14,317.32,4711.07,6,Pizza,Android,Credit Card,4.7,0,0
+SWGY00392,36,Hyderabad,18,284.65,5102.27,14,Chinese,Android,Cash on Delivery,3.0,1,9
+SWGY00393,30,Kolkata,13,304.73,3579.55,16,,Android,Credit Card,2.8,0,13
+SWGY00394,30,Pune,11,447.73,4847.64,10,South Indian,Web,Cash on Delivery,2.6,0,3
+SWGY00395,35,Ahmedabad,15,442.1,6004.43,16,Chinese,Android,UPI,4.4,0,10
+SWGY00396,21,Ahmedabad,13,434.43,6174.15,6,Chinese,Web,Debit Card,3.3,1,11
+SWGY00397,21,Ahmedabad,15,391.64,5436.85,6,Chinese,Android,Wallet,3.9,0,12
+SWGY00398,27,Hyderabad,12,275.81,3447.16,14,Burger,Android,Credit Card,3.7,1,10
+SWGY00399,32,Ahmedabad,15,291.28,4782.25,17,North Indian,iOS,Credit Card,,0,10
+SWGY00400,29,Bangalore,11,328.4,3847.91,12,North Indian,iOS,UPI,4.3,1,3
+SWGY00401,27,Delhi,11,404.24,4623.95,19,South Indian,Web,Cash on Delivery,3.7,0,0
+SWGY00402,23,Chennai,18,198.55,3816.59,19,North Indian,Web,Credit Card,3.7,1,2
+SWGY00403,34,Pune,16,294.56,5167.1,16,Pizza,Web,Cash on Delivery,3.9,0,4
+SWGY00404,20,Delhi,12,202.31,2486.6,6,Biryani,iOS,Credit Card,4.2,1,5
+SWGY00405,30,Hyderabad,10,318.96,3227.33,11,Healthy,Android,Debit Card,3.2,1,8
+SWGY00406,26,Chennai,17,422.7,7370.26,7,North Indian,iOS,UPI,4.3,0,8
+SWGY00407,36,Hyderabad,15,391.27,5907.42,12,Desserts,Android,Cash on Delivery,4.7,1,8
+SWGY00408,37,Hyderabad,16,241.52,3968.68,11,Pizza,Web,UPI,2.9,1,10
+SWGY00409,31,Bangalore,18,443.52,7903.23,18,Pizza,iOS,Wallet,4.0,0,0
+SWGY00410,28,Mumbai,14,360.18,4758.63,12,Desserts,Web,UPI,3.6,0,11
+SWGY00411,24,Mumbai,10,182.82,1689.31,18,Biryani,Android,Cash on Delivery,4.2,1,8
+SWGY00412,29,Hyderabad,19,248.96,4321.9,11,Healthy,Android,Cash on Delivery,3.1,0,12
+SWGY00413,23,Ahmedabad,16,250.39,3816.64,15,Pizza,iOS,Wallet,4.8,0,7
+SWGY00414,24,Delhi,14,198.7,2529.26,10,Desserts,iOS,Wallet,2.8,0,1
+SWGY00415,29,Ahmedabad,12,439.15,5340.63,17,South Indian,iOS,Credit Card,3.7,1,12
+SWGY00416,30,Kolkata,18,309.13,5323.75,11,North Indian,Web,Cash on Delivery,,1,10
+SWGY00417,29,Hyderabad,10,421.87,4492.52,9,Chinese,Android,UPI,3.4,1,0
+SWGY00418,27,Kolkata,10,267.0,2442.63,11,Desserts,iOS,Wallet,3.3,1,0
+SWGY00419,21,Ahmedabad,10,213.81,2021.11,5,Healthy,Web,,3.9,1,11
+SWGY00420,27,Kolkata,12,308.07,3867.09,5,Desserts,Web,Wallet,3.8,1,5
+SWGY00421,35,Hyderabad,15,210.77,3224.0,13,Desserts,Web,Cash on Delivery,3.8,1,8
+SWGY00422,24,Bangalore,19,311.22,5398.2,18,Biryani,Android,Wallet,4.3,0,6
+SWGY00423,22,Mumbai,12,428.48,5529.7,9,Burger,iOS,Cash on Delivery,3.6,1,4
+SWGY00424,31,Delhi,17,320.61,5861.57,17,Chinese,iOS,Wallet,4.0,1,10
+SWGY00425,32,Kolkata,19,346.45,6359.37,9,Burger,Web,Credit Card,3.5,0,1
+SWGY00426,32,Hyderabad,11,222.29,2367.17,7,Burger,iOS,Wallet,3.3,0,0
+SWGY00427,29,Bangalore,18,191.81,3790.23,9,Burger,Android,Credit Card,3.6,0,1
+SWGY00428,23,Ahmedabad,12,209.92,2582.59,7,Healthy,iOS,Credit Card,3.5,1,0
+SWGY00429,28,Mumbai,14,341.6,4812.4,13,Chinese,Web,UPI,3.5,0,2
+SWGY00430,21,Hyderabad,19,205.65,4171.67,13,,Android,Cash on Delivery,,1,5
+SWGY00431,20,Delhi,17,281.52,4580.3,10,South Indian,iOS,Wallet,3.6,1,12
+SWGY00432,26,Ahmedabad,11,328.52,3562.59,19,,Android,Wallet,3.4,1,7
+SWGY00433,36,Bangalore,15,284.94,4075.54,5,Biryani,iOS,Debit Card,3.8,0,2
+SWGY00434,22,Ahmedabad,14,224.19,3320.24,11,Desserts,Android,Wallet,3.9,0,9
+SWGY00435,22,Pune,19,253.92,4895.32,11,South Indian,Web,Cash on Delivery,3.1,1,8
+SWGY00436,22,Ahmedabad,18,430.65,7997.85,18,Pizza,Web,Cash on Delivery,3.6,1,9
+SWGY00437,36,Kolkata,14,362.52,4823.79,14,Desserts,Web,Wallet,3.6,1,4
+SWGY00438,26,Ahmedabad,11,313.93,3260.04,14,Biryani,Android,Credit Card,3.7,0,6
+SWGY00439,33,Bangalore,14,183.43,2562.09,8,Chinese,Android,Debit Card,4.2,1,7
+SWGY00440,36,Ahmedabad,13,447.95,6100.07,12,South Indian,Web,Cash on Delivery,3.9,0,2
+SWGY00441,37,Ahmedabad,16,361.29,5809.87,10,North Indian,Web,Debit Card,4.5,1,1
+SWGY00442,32,Chennai,15,265.57,3611.19,8,Pizza,Android,Debit Card,3.8,0,1
+SWGY00443,37,Hyderabad,11,417.4,4929.86,8,Healthy,Android,Cash on Delivery,4.9,1,4
+SWGY00444,23,Chennai,14,249.78,3192.42,6,Healthy,Android,Credit Card,3.5,0,14
+SWGY00445,20,Ahmedabad,16,326.88,5706.96,18,Biryani,Android,Credit Card,3.3,0,0
+SWGY00446,37,Hyderabad,16,351.74,5093.34,6,Chinese,Android,Cash on Delivery,4.1,0,14
+SWGY00447,20,Chennai,14,239.69,3486.12,16,Burger,iOS,Wallet,4.6,0,1
+SWGY00448,32,Ahmedabad,18,444.17,7326.96,18,Burger,iOS,Wallet,3.0,0,12
+SWGY00449,29,Delhi,13,382.01,5374.05,8,Biryani,iOS,Debit Card,3.7,0,8
+SWGY00450,30,Chennai,12,330.61,3939.09,9,Chinese,Android,Wallet,3.4,1,6
+SWGY00451,28,Hyderabad,13,228.76,2758.29,12,Desserts,Android,Debit Card,3.9,1,14
+SWGY00452,28,Chennai,14,194.54,2636.87,19,Desserts,Android,Wallet,3.8,1,14
+SWGY00453,24,Pune,15,266.42,3728.35,10,Desserts,Web,Credit Card,4.6,1,5
+SWGY00454,20,Pune,12,383.36,4297.24,18,Pizza,Web,Credit Card,3.7,0,8
+SWGY00455,36,Delhi,11,252.72,3029.05,19,Desserts,Web,Credit Card,4.6,1,6
+SWGY00456,21,Bangalore,13,325.68,4187.48,8,North Indian,Web,Wallet,3.6,0,13
+SWGY00457,32,Bangalore,14,376.55,5576.13,17,South Indian,iOS,Debit Card,4.4,0,10
+SWGY00458,28,Hyderabad,13,209.14,2794.8,15,Healthy,Android,Debit Card,3.9,0,4
+SWGY00459,23,Kolkata,12,365.03,4534.93,11,Desserts,iOS,Credit Card,4.8,1,14
+SWGY00460,24,Bangalore,17,204.81,3225.22,12,Biryani,Android,Credit Card,2.9,0,8
+SWGY00461,30,Hyderabad,19,440.59,7926.08,6,Biryani,iOS,Wallet,3.1,1,5
+SWGY00462,22,Delhi,13,311.87,4286.78,16,Burger,Web,Wallet,,1,5
+SWGY00463,31,Kolkata,11,220.68,2656.07,11,North Indian,iOS,Debit Card,3.4,1,10
+SWGY00464,32,Kolkata,11,272.44,2854.63,19,North Indian,iOS,UPI,3.4,1,3
+SWGY00465,26,Pune,10,291.62,2782.99,18,Pizza,Android,Debit Card,3.3,1,12
+SWGY00466,34,Ahmedabad,13,384.71,4974.12,6,Desserts,Web,Wallet,4.5,0,11
+SWGY00467,26,Kolkata,19,380.72,7933.76,6,Desserts,iOS,Cash on Delivery,3.0,0,0
+SWGY00468,27,Mumbai,18,345.22,5926.89,12,Pizza,Android,Wallet,3.8,1,4
+SWGY00469,24,Hyderabad,16,208.6,3275.52,6,North Indian,Web,Wallet,3.6,0,10
+SWGY00470,33,Kolkata,19,220.92,4526.2,19,South Indian,Web,Cash on Delivery,4.4,1,8
+SWGY00471,23,Kolkata,16,205.31,2958.45,15,Healthy,Android,Wallet,3.5,0,12
+SWGY00472,29,Mumbai,16,335.84,4878.78,13,Chinese,Android,Debit Card,4.0,0,7
+SWGY00473,34,Kolkata,17,416.83,7233.56,16,Pizza,Android,Cash on Delivery,,0,7
+SWGY00474,37,Ahmedabad,10,297.13,3213.35,5,,Web,UPI,5.0,0,4
+SWGY00475,32,Mumbai,19,223.43,4023.43,19,Healthy,Android,Wallet,3.7,0,11
+SWGY00476,27,Pune,19,330.67,6244.61,13,Burger,iOS,UPI,3.8,0,8
+SWGY00477,28,Chennai,17,399.17,6718.71,19,North Indian,Android,UPI,4.8,0,2
+SWGY00478,35,Kolkata,13,380.26,4916.69,5,Healthy,iOS,Cash on Delivery,3.4,0,2
+SWGY00479,35,Kolkata,13,417.99,5567.04,14,North Indian,iOS,Credit Card,4.8,0,0
+SWGY00480,26,Hyderabad,13,255.03,3295.37,17,Biryani,iOS,UPI,3.6,0,8
+SWGY00481,33,Ahmedabad,15,232.37,3448.89,14,Burger,iOS,UPI,4.2,0,5
+SWGY00482,33,Hyderabad,16,417.55,6646.45,6,Pizza,Android,Credit Card,3.5,0,1
+SWGY00483,23,Chennai,15,357.54,5460.59,10,South Indian,Web,Debit Card,3.0,0,7
+SWGY00484,34,Kolkata,10,263.95,2659.04,10,Healthy,iOS,Credit Card,4.0,1,11
+SWGY00485,22,Ahmedabad,17,380.43,6925.44,5,Desserts,Android,Debit Card,4.2,0,8
+SWGY00486,24,Mumbai,19,400.08,6916.65,11,Pizza,iOS,Debit Card,3.0,0,8
+SWGY00487,20,Kolkata,16,346.04,5905.8,12,South Indian,Android,Credit Card,3.6,0,1
+SWGY00488,22,Pune,15,365.73,5863.28,6,Chinese,iOS,UPI,4.5,0,1
+SWGY00489,34,Kolkata,15,281.32,4038.27,12,South Indian,Web,Debit Card,4.2,0,12
+SWGY00490,27,Bangalore,14,325.45,4522.42,13,Healthy,iOS,Credit Card,3.6,0,6
+SWGY00491,23,Ahmedabad,15,321.52,4763.56,10,Burger,Web,Wallet,3.4,1,10
+SWGY00492,21,Bangalore,18,408.97,6947.07,9,Burger,Web,UPI,5.0,1,3
+SWGY00493,29,Mumbai,19,406.79,7569.48,16,Burger,Android,Debit Card,2.9,1,12
+SWGY00494,23,Kolkata,18,404.82,6622.83,13,Chinese,iOS,Cash on Delivery,3.8,0,0
+SWGY00495,22,Mumbai,19,182.98,3322.11,17,Biryani,iOS,UPI,2.9,0,7
+SWGY00496,21,Delhi,17,382.38,6912.13,16,Healthy,Web,Wallet,4.6,0,1
+SWGY00497,36,Kolkata,19,384.84,6996.95,15,North Indian,iOS,Wallet,3.8,1,13
+SWGY00498,32,Bangalore,18,363.16,6952.94,13,North Indian,Android,Credit Card,3.9,0,2
+SWGY00499,24,Ahmedabad,19,384.19,7345.77,5,,Web,Wallet,,0,4
+SWGY00500,28,Bangalore,17,407.33,7450.73,15,Chinese,Web,Cash on Delivery,3.4,1,13
+SWGY00501,25,Mumbai,17,306.99,5296.82,7,Burger,Android,Credit Card,4.8,1,2
+SWGY00502,24,Chennai,10,315.55,2858.71,13,Desserts,Android,Wallet,3.6,0,6
+SWGY00503,29,Kolkata,19,213.67,4202.22,15,Desserts,Android,,3.7,0,6
+SWGY00504,27,Pune,14,284.05,3614.72,6,Chinese,iOS,UPI,5.0,0,13
+SWGY00505,26,Hyderabad,13,353.71,4552.78,16,Chinese,Android,Cash on Delivery,3.7,0,1
+SWGY00506,26,Ahmedabad,11,390.71,4666.9,8,Burger,Android,Cash on Delivery,3.0,1,12
+SWGY00507,25,Pune,17,238.65,3785.34,8,Burger,Web,Cash on Delivery,4.0,0,12
+SWGY00508,22,Pune,12,217.21,2549.14,6,Chinese,iOS,Debit Card,3.7,0,6
+SWGY00509,34,Kolkata,13,359.02,4881.84,19,Healthy,Web,Wallet,4.0,1,10
+SWGY00510,23,Chennai,16,180.51,3108.92,7,Pizza,Web,UPI,3.7,0,5
+SWGY00511,31,Kolkata,19,228.16,4483.26,17,Burger,Android,UPI,5.0,0,9
+SWGY00512,25,Chennai,18,187.85,3217.75,7,Desserts,iOS,Debit Card,4.1,1,8
+SWGY00513,23,Delhi,11,225.06,2562.1,5,Pizza,Android,Credit Card,3.2,1,12
+SWGY00514,34,Ahmedabad,12,228.96,2635.78,10,Desserts,Web,Wallet,3.9,0,8
+SWGY00515,28,Mumbai,13,284.67,3862.4,12,North Indian,iOS,Cash on Delivery,3.3,1,1
+SWGY00516,24,Mumbai,19,288.63,5981.92,16,Burger,Web,,3.7,1,6
+SWGY00517,32,Pune,10,416.05,4344.73,7,Burger,Web,Debit Card,3.3,0,4
+SWGY00518,37,Hyderabad,16,317.73,5452.63,9,South Indian,iOS,Wallet,,1,12
+SWGY00519,24,Delhi,11,375.32,3717.4,5,Healthy,Android,Wallet,3.4,0,5
+SWGY00520,35,Mumbai,14,208.12,3040.42,14,Pizza,Android,Wallet,4.2,0,0
+SWGY00521,33,Mumbai,10,240.87,2567.46,11,North Indian,Web,Credit Card,3.6,0,6
+SWGY00522,35,Hyderabad,12,369.79,4029.78,14,Desserts,Android,Credit Card,3.1,0,5
+SWGY00523,34,Hyderabad,11,194.26,2295.64,17,Pizza,iOS,Debit Card,3.9,1,3
+SWGY00524,23,Mumbai,10,311.38,2962.29,5,Biryani,iOS,Cash on Delivery,,0,0
+SWGY00525,26,Bangalore,16,341.83,5650.08,16,North Indian,Android,Credit Card,4.1,0,8
+SWGY00526,35,Hyderabad,14,342.58,5084.22,15,Desserts,Android,UPI,2.2,0,3
+SWGY00527,27,Bangalore,10,186.19,1922.49,13,Chinese,Web,Credit Card,3.1,0,1
+SWGY00528,36,Ahmedabad,15,266.97,3678.0,12,Healthy,iOS,Credit Card,4.4,1,7
+SWGY00529,35,Delhi,14,351.85,5020.83,11,Chinese,Android,Wallet,3.2,1,1
+SWGY00530,29,Hyderabad,12,220.23,2668.97,14,,Android,UPI,3.9,1,4
+SWGY00531,29,Ahmedabad,16,367.76,6355.31,19,North Indian,Android,,3.0,0,10
+SWGY00532,21,Chennai,19,381.4,7107.81,11,South Indian,Web,,4.2,1,5
+SWGY00533,28,Pune,18,445.13,7725.66,9,,iOS,Cash on Delivery,4.4,1,10
+SWGY00534,36,Bangalore,18,236.66,4472.7,9,North Indian,Web,Debit Card,4.2,0,12
+SWGY00535,30,Delhi,18,402.79,7123.51,15,Desserts,iOS,Wallet,4.4,1,7
+SWGY00536,29,Bangalore,11,320.48,3628.29,17,Burger,iOS,Debit Card,4.7,0,10
+SWGY00537,36,Chennai,12,280.83,3468.73,9,Healthy,Web,Credit Card,3.1,1,0
+SWGY00538,23,Delhi,16,213.04,3673.21,5,Chinese,Android,Credit Card,3.3,1,0
+SWGY00539,35,Mumbai,14,378.59,5404.83,12,Healthy,Web,Wallet,4.3,1,11
+SWGY00540,34,Chennai,11,243.68,2681.65,16,Biryani,Android,Debit Card,4.5,1,3
+SWGY00541,24,Kolkata,12,280.28,3120.48,15,Healthy,Web,UPI,3.4,0,4
+SWGY00542,25,Kolkata,19,196.89,3453.35,5,Desserts,Android,Debit Card,3.4,0,12
+SWGY00543,36,Hyderabad,15,396.37,5534.49,8,North Indian,Web,Cash on Delivery,3.4,1,14
+SWGY00544,20,Delhi,16,386.98,5785.3,19,Chinese,iOS,Credit Card,2.8,0,12
+SWGY00545,23,Hyderabad,18,378.08,6993.03,13,Biryani,Android,UPI,3.0,1,8
+SWGY00546,36,Delhi,10,260.85,2734.22,18,Burger,Web,Credit Card,3.1,1,10
+SWGY00547,28,Chennai,16,226.84,3651.2,13,Desserts,Web,Debit Card,3.6,1,13
+SWGY00548,21,Delhi,17,352.14,6380.29,9,Healthy,Android,Wallet,4.0,1,6
+SWGY00549,27,Mumbai,12,313.96,4137.75,8,Burger,iOS,UPI,4.1,1,6
+SWGY00550,34,Pune,13,228.13,3155.48,7,Chinese,Web,Wallet,3.5,1,7
+SWGY00551,26,Kolkata,19,365.2,7209.17,7,Desserts,Android,Debit Card,3.5,0,14
+SWGY00552,25,Pune,15,447.6,6757.69,16,Burger,Android,Cash on Delivery,3.9,0,4
+SWGY00553,20,Delhi,19,381.75,7179.04,9,Burger,iOS,Wallet,2.9,1,4
+SWGY00554,34,Pune,16,379.8,5571.63,14,Pizza,iOS,Wallet,4.4,0,0
+SWGY00555,26,Mumbai,13,436.58,5561.37,5,Desserts,iOS,Debit Card,4.6,1,13
+SWGY00556,36,Kolkata,17,234.79,4318.89,9,Biryani,iOS,UPI,3.4,0,8
+SWGY00557,21,Ahmedabad,14,332.7,4944.72,10,Biryani,Web,Debit Card,3.6,0,5
+SWGY00558,28,Delhi,10,444.5,4192.61,11,Pizza,Web,Wallet,4.5,0,8
+SWGY00559,28,Kolkata,13,224.63,2900.68,16,Pizza,iOS,Credit Card,3.7,1,2
+SWGY00560,32,Pune,12,369.07,4709.36,13,Biryani,iOS,Credit Card,4.2,0,4
+SWGY00561,25,Ahmedabad,18,338.17,5560.37,7,Pizza,iOS,Wallet,3.7,1,1
+SWGY00562,25,Bangalore,17,338.35,5622.4,19,Pizza,iOS,UPI,4.7,1,9
+SWGY00563,22,Kolkata,10,368.37,3942.93,6,Biryani,Android,Wallet,4.1,1,4
+SWGY00564,36,Bangalore,15,431.0,6340.69,18,Desserts,Android,Credit Card,4.1,0,14
+SWGY00565,36,Chennai,18,391.3,6448.35,7,Burger,Android,Cash on Delivery,4.1,0,12
+SWGY00566,31,Ahmedabad,16,195.16,3149.07,16,Desserts,Android,Wallet,3.5,0,12
+SWGY00567,35,Ahmedabad,13,410.24,5718.92,13,Burger,Web,Wallet,3.5,1,12
+SWGY00568,34,Kolkata,10,240.9,2452.46,16,Pizza,Android,Cash on Delivery,4.3,1,14
+SWGY00569,32,Chennai,11,281.77,2929.76,11,Pizza,Android,UPI,3.9,0,13
+SWGY00570,20,Pune,14,304.67,4166.6,13,South Indian,Android,Debit Card,3.1,1,7
+SWGY00571,36,Hyderabad,14,309.84,4294.55,17,Healthy,Android,Credit Card,4.9,0,10
+SWGY00572,22,Delhi,17,297.5,5137.66,6,Healthy,iOS,Credit Card,4.4,0,1
+SWGY00573,34,Chennai,15,433.09,6833.24,9,Burger,iOS,Debit Card,3.8,0,7
+SWGY00574,23,Ahmedabad,17,370.63,5795.16,17,Chinese,iOS,Debit Card,3.6,0,3
+SWGY00575,23,Hyderabad,11,350.42,4154.97,8,Pizza,iOS,Debit Card,3.9,1,9
+SWGY00576,37,Ahmedabad,12,193.46,2095.05,19,North Indian,Android,Debit Card,4.1,0,9
+SWGY00577,36,Kolkata,15,424.06,6195.53,6,Pizza,Web,Credit Card,2.6,0,14
+SWGY00578,30,Pune,19,425.54,7320.99,13,South Indian,iOS,Wallet,5.0,0,0
+SWGY00579,22,Mumbai,12,390.66,4587.55,13,Burger,Android,Wallet,3.3,0,12
+SWGY00580,27,Ahmedabad,15,181.9,2742.55,10,Desserts,iOS,Cash on Delivery,3.8,0,4
+SWGY00581,33,Pune,15,195.47,2938.83,15,Pizza,iOS,Wallet,3.8,0,12
+SWGY00582,20,Bangalore,11,240.81,2471.77,10,,iOS,UPI,5.0,0,0
+SWGY00583,33,Ahmedabad,16,215.46,3547.92,12,Biryani,iOS,UPI,3.7,1,6
+SWGY00584,21,Hyderabad,11,287.69,2876.43,10,Biryani,Android,Debit Card,,1,7
+SWGY00585,23,Pune,15,429.11,6773.78,5,,Android,Cash on Delivery,4.0,1,2
+SWGY00586,25,Chennai,10,307.46,3349.21,8,Pizza,Android,Credit Card,3.2,1,2
+SWGY00587,20,Pune,12,183.62,2132.81,17,Chinese,Web,Wallet,3.9,0,6
+SWGY00588,36,Chennai,11,256.34,2829.48,11,South Indian,iOS,Wallet,3.7,1,3
+SWGY00589,27,Chennai,16,192.04,2998.24,17,Biryani,Web,Credit Card,3.1,1,2
+SWGY00590,20,Mumbai,13,189.8,2223.94,17,Biryani,Web,UPI,4.0,1,14
+SWGY00591,24,Hyderabad,17,254.44,4226.82,6,North Indian,Web,Debit Card,3.8,0,7
+SWGY00592,35,Delhi,15,254.42,4038.88,13,Biryani,Android,Cash on Delivery,4.1,1,2
+SWGY00593,25,Hyderabad,19,392.52,7601.14,12,Biryani,Android,UPI,3.9,1,12
+SWGY00594,27,Kolkata,13,443.21,5302.19,12,North Indian,iOS,Cash on Delivery,3.4,0,13
+SWGY00595,32,Ahmedabad,14,280.23,4195.54,11,South Indian,Android,Debit Card,4.3,1,6
+SWGY00596,35,Hyderabad,18,295.8,5357.49,8,Healthy,Android,Wallet,3.4,0,1
+SWGY00597,22,Ahmedabad,16,408.09,6975.75,6,Burger,Web,Debit Card,1.9,1,10
+SWGY00598,31,Ahmedabad,19,252.4,4872.49,7,Desserts,Android,UPI,3.9,0,10
+SWGY00599,35,Ahmedabad,18,222.22,4047.77,16,South Indian,iOS,Wallet,3.5,1,0
+SWGY00600,30,Mumbai,16,410.33,6047.03,10,Chinese,iOS,Debit Card,4.0,1,11
+SWGY00601,29,Delhi,10,192.56,1797.45,16,North Indian,Web,Wallet,5.0,1,5
+SWGY00602,23,Chennai,17,347.32,6461.83,16,Chinese,Android,Wallet,5.0,0,7
+SWGY00603,31,Hyderabad,13,331.74,4078.41,9,Healthy,Web,Cash on Delivery,3.7,1,0
+SWGY00604,21,Kolkata,12,273.4,3594.07,16,Desserts,iOS,Cash on Delivery,3.3,0,12
+SWGY00605,24,Hyderabad,16,265.1,4268.69,12,Desserts,iOS,UPI,4.2,0,9
+SWGY00606,27,Chennai,12,388.4,4321.31,10,Biryani,Android,Debit Card,3.6,0,11
+SWGY00607,26,Pune,17,203.33,3179.67,10,Pizza,Android,Credit Card,4.0,0,8
+SWGY00608,33,Ahmedabad,15,243.93,3445.92,5,Burger,iOS,Debit Card,3.4,1,14
+SWGY00609,22,Pune,14,377.76,5738.87,8,Pizza,iOS,Wallet,4.0,1,2
+SWGY00610,37,Kolkata,13,328.05,4191.38,9,North Indian,Web,UPI,3.3,1,2
+SWGY00611,35,Pune,17,214.56,3571.19,16,South Indian,Web,UPI,,0,3
+SWGY00612,37,Pune,17,418.18,6843.42,15,Biryani,Web,Credit Card,3.4,1,10
+SWGY00613,35,Ahmedabad,10,286.23,2660.27,7,North Indian,Android,Wallet,4.2,0,14
+SWGY00614,27,Chennai,18,403.52,7245.79,17,Chinese,Android,Wallet,3.0,0,0
+SWGY00615,20,Chennai,14,392.68,5090.79,13,Healthy,iOS,UPI,4.3,0,8
+SWGY00616,36,Chennai,13,348.59,4835.79,5,Chinese,Android,UPI,3.2,1,10
+SWGY00617,31,Hyderabad,15,313.51,4580.75,10,North Indian,Android,Credit Card,,1,2
+SWGY00618,30,Delhi,15,444.48,6500.24,10,Healthy,Android,Credit Card,4.4,0,12
+SWGY00619,24,Hyderabad,11,219.14,2398.01,14,Desserts,Android,Cash on Delivery,3.7,1,9
+SWGY00620,31,Pune,17,375.79,6317.08,9,Chinese,Android,UPI,3.2,1,3
+SWGY00621,36,Delhi,16,231.62,4072.73,16,Pizza,Android,Credit Card,4.1,0,0
+SWGY00622,25,Bangalore,10,271.33,2737.94,19,North Indian,Android,,3.3,0,3
+SWGY00623,20,Hyderabad,14,263.35,3383.23,9,North Indian,Android,Cash on Delivery,3.6,1,12
+SWGY00624,24,Hyderabad,15,435.7,6675.2,14,Pizza,iOS,,4.0,0,0
+SWGY00625,33,Ahmedabad,13,441.19,5335.76,18,South Indian,iOS,Credit Card,4.6,0,4
+SWGY00626,24,Chennai,11,229.41,2286.81,17,Burger,Web,UPI,3.8,1,4
+SWGY00627,20,Chennai,13,185.95,2644.93,9,Pizza,Web,Cash on Delivery,3.8,1,13
+SWGY00628,37,Delhi,10,374.4,3948.85,10,,Web,Debit Card,4.2,0,10
+SWGY00629,35,Hyderabad,16,292.86,5135.65,12,Desserts,Android,UPI,3.8,1,6
+SWGY00630,28,Chennai,11,203.99,2233.93,6,Chinese,Web,UPI,4.2,0,13
+SWGY00631,24,Hyderabad,11,364.61,4036.63,10,Desserts,Web,UPI,4.4,0,7
+SWGY00632,21,Pune,18,327.18,5498.57,5,Pizza,iOS,UPI,3.6,1,3
+SWGY00633,34,Bangalore,14,444.74,5911.18,8,Biryani,Android,Credit Card,1.8,0,6
+SWGY00634,26,Chennai,11,241.4,2835.2,18,South Indian,Android,Debit Card,3.3,0,3
+SWGY00635,23,Mumbai,18,289.07,5053.67,14,Burger,Android,Wallet,4.5,0,2
+SWGY00636,20,Bangalore,18,326.49,6260.9,7,Chinese,Android,UPI,3.8,1,14
+SWGY00637,32,Chennai,10,393.76,4102.19,13,Desserts,Web,Wallet,3.6,1,5
+SWGY00638,26,Mumbai,12,328.19,3683.96,7,Pizza,iOS,Credit Card,4.5,1,3
+SWGY00639,34,Mumbai,13,345.48,4497.97,19,Chinese,Android,Debit Card,3.7,0,13
+SWGY00640,33,Chennai,16,241.06,3993.79,10,North Indian,Android,Cash on Delivery,2.5,0,2
+SWGY00641,37,Bangalore,19,408.67,7353.22,5,Burger,iOS,Cash on Delivery,2.9,1,14
+SWGY00642,29,Ahmedabad,13,295.73,4098.76,16,Pizza,Android,Cash on Delivery,4.1,1,14
+SWGY00643,28,Delhi,11,218.06,2420.16,10,Biryani,Android,,3.8,1,8
+SWGY00644,27,Mumbai,16,359.33,5364.37,8,Chinese,iOS,Cash on Delivery,4.7,0,4
+SWGY00645,29,Chennai,15,238.34,3634.5,12,Healthy,Android,Debit Card,3.4,1,12
+SWGY00646,36,Ahmedabad,12,206.34,2723.57,17,Healthy,Android,UPI,3.6,0,13
+SWGY00647,21,Ahmedabad,15,412.74,5758.32,15,Burger,Web,Cash on Delivery,3.3,1,6
+SWGY00648,25,Ahmedabad,15,304.24,4852.77,13,South Indian,iOS,UPI,3.5,0,11
+SWGY00649,24,Pune,14,382.31,5038.98,8,Healthy,Web,Wallet,2.7,0,13
+SWGY00650,28,Bangalore,13,258.46,3549.73,14,South Indian,iOS,UPI,3.6,1,5
+SWGY00651,24,Mumbai,19,392.48,7807.01,16,Chinese,iOS,Wallet,3.8,0,9
+SWGY00652,37,Chennai,10,210.22,2018.34,14,Chinese,Android,UPI,3.7,1,14
+SWGY00653,28,Ahmedabad,19,276.11,5063.39,10,Desserts,iOS,Wallet,5.0,0,4
+SWGY00654,36,Delhi,15,444.08,7050.86,5,Burger,Web,UPI,4.9,0,6
+SWGY00655,36,Delhi,11,394.38,4304.7,8,Biryani,iOS,UPI,3.3,1,10
+SWGY00656,31,Kolkata,12,314.26,3945.2,11,North Indian,Android,Debit Card,2.6,0,5
+SWGY00657,26,Ahmedabad,17,271.74,4294.35,16,Pizza,iOS,Wallet,3.7,1,9
+SWGY00658,22,Delhi,19,415.48,8450.68,19,,Android,UPI,4.0,1,1
+SWGY00659,29,Mumbai,15,327.11,5113.58,5,Biryani,Android,Debit Card,3.3,1,12
+SWGY00660,21,Bangalore,12,384.77,4993.09,12,Desserts,iOS,Debit Card,3.3,0,12
+SWGY00661,22,Bangalore,16,383.61,5686.46,16,Pizza,iOS,Wallet,4.7,0,12
+SWGY00662,35,Chennai,13,184.85,2447.69,14,Burger,iOS,UPI,3.6,0,2
+SWGY00663,21,Delhi,18,214.09,3929.99,16,Pizza,Android,Debit Card,4.2,1,1
+SWGY00664,29,Hyderabad,14,358.1,4866.47,15,North Indian,Android,Cash on Delivery,3.2,1,11
+SWGY00665,25,Delhi,12,223.64,2661.36,10,Pizza,Web,Cash on Delivery,3.8,0,2
+SWGY00666,30,Kolkata,11,248.98,2485.74,9,Burger,Web,Cash on Delivery,3.6,0,0
+SWGY00667,26,Hyderabad,11,435.59,5027.12,14,Biryani,Web,UPI,3.4,1,7
+SWGY00668,34,Kolkata,12,331.25,4014.2,15,North Indian,Android,Cash on Delivery,4.5,0,5
+SWGY00669,25,Ahmedabad,11,382.7,3837.31,19,South Indian,Web,Credit Card,3.0,1,12
+SWGY00670,28,Ahmedabad,13,330.65,4453.91,18,Desserts,iOS,Wallet,4.0,0,1
+SWGY00671,31,Chennai,11,329.18,3596.91,13,Pizza,iOS,Credit Card,3.6,1,7
+SWGY00672,22,Kolkata,19,205.42,3539.6,6,Chinese,iOS,Credit Card,4.0,0,5
+SWGY00673,34,Chennai,18,272.79,5371.38,9,Healthy,Web,Cash on Delivery,,0,6
+SWGY00674,21,Mumbai,11,256.26,3072.01,10,Pizza,iOS,Wallet,4.3,1,10
+SWGY00675,21,Delhi,18,285.5,5152.2,11,South Indian,Android,Debit Card,3.2,1,0
+SWGY00676,22,Hyderabad,15,395.55,5451.12,9,Pizza,Android,Credit Card,4.5,1,6
+SWGY00677,25,Hyderabad,10,280.42,2947.02,13,Burger,iOS,Debit Card,3.8,0,2
+SWGY00678,34,Chennai,13,301.96,3919.12,5,Biryani,iOS,Debit Card,3.0,1,10
+SWGY00679,29,Delhi,10,287.29,2759.42,11,Biryani,Android,UPI,4.2,1,11
+SWGY00680,28,Bangalore,15,205.22,3073.02,14,Chinese,iOS,Wallet,3.7,0,7
+SWGY00681,20,Hyderabad,13,299.09,3905.62,11,Desserts,Android,Wallet,2.8,1,5
+SWGY00682,35,Bangalore,12,232.81,2828.81,8,Chinese,Web,Credit Card,4.0,1,3
+SWGY00683,25,Delhi,12,230.42,2732.48,13,Desserts,Web,UPI,4.4,1,10
+SWGY00684,28,Bangalore,18,205.39,3775.21,18,Burger,Android,UPI,4.6,0,7
+SWGY00685,23,Mumbai,15,276.3,4491.61,16,Healthy,Web,UPI,3.6,0,8
+SWGY00686,21,Kolkata,18,384.52,6730.7,15,Desserts,Web,Wallet,,0,9
+SWGY00687,23,Ahmedabad,14,254.64,3725.88,9,Biryani,Android,Wallet,3.8,1,1
+SWGY00688,20,Ahmedabad,11,264.33,3137.06,8,Biryani,iOS,Cash on Delivery,4.7,0,14
+SWGY00689,29,Chennai,17,353.52,5956.96,17,South Indian,Web,Wallet,3.3,1,5
+SWGY00690,34,Mumbai,14,232.88,3223.41,11,Desserts,iOS,Wallet,3.5,1,4
+SWGY00691,35,Hyderabad,11,422.18,4738.81,8,Burger,iOS,UPI,3.3,1,4
+SWGY00692,23,Chennai,13,320.45,4242.03,19,South Indian,Web,Debit Card,2.9,0,9
+SWGY00693,21,Chennai,18,300.85,5747.41,7,,iOS,Credit Card,3.9,0,10
+SWGY00694,32,Ahmedabad,13,330.61,4277.73,13,North Indian,iOS,Debit Card,4.8,1,2
+SWGY00695,20,Delhi,13,224.83,3212.79,15,Biryani,Web,Credit Card,3.7,1,11
+SWGY00696,36,Hyderabad,11,345.64,3467.04,12,Chinese,Web,Cash on Delivery,3.3,0,7
+SWGY00697,32,Chennai,15,278.04,3756.14,5,Chinese,iOS,Wallet,3.9,0,13
+SWGY00698,23,Hyderabad,11,422.24,4774.88,11,Burger,iOS,Credit Card,4.2,0,7
+SWGY00699,26,Kolkata,16,225.59,3463.94,13,Desserts,iOS,Credit Card,3.7,1,11
+SWGY00700,36,Delhi,12,316.9,3605.39,12,,Android,Credit Card,4.6,0,4
+SWGY00701,22,Hyderabad,1,187.07,184.89,67,Biryani,Android,Credit Card,3.3,0,7
+SWGY00702,21,Bangalore,4,175.05,767.99,63,Desserts,iOS,Wallet,3.6,0,9
+SWGY00703,38,Chennai,3,188.22,552.88,43,South Indian,Web,Debit Card,4.0,1,14
+SWGY00704,57,Bangalore,1,213.2,222.38,80,Desserts,Android,Credit Card,4.0,0,7
+SWGY00705,31,Delhi,2,188.71,360.96,36,North Indian,Android,UPI,3.8,1,2
+SWGY00706,56,Mumbai,4,165.59,644.31,69,Desserts,iOS,Credit Card,3.0,1,1
+SWGY00707,48,Bangalore,1,200.02,187.65,84,Chinese,Android,Wallet,5.0,1,8
+SWGY00708,31,Chennai,5,174.25,844.62,51,Healthy,iOS,UPI,3.7,0,1
+SWGY00709,23,Chennai,6,137.14,830.59,55,Desserts,Web,Wallet,3.9,0,8
+SWGY00710,29,Ahmedabad,2,203.99,448.1,32,North Indian,iOS,Cash on Delivery,4.2,0,3
+SWGY00711,33,Delhi,6,111.07,688.28,89,,Web,Wallet,3.4,1,11
+SWGY00712,34,Ahmedabad,6,180.05,1015.32,77,Pizza,Android,UPI,3.8,0,12
+SWGY00713,40,Chennai,1,203.42,184.91,33,North Indian,Android,Debit Card,3.4,1,1
+SWGY00714,31,Kolkata,2,182.38,337.51,56,Healthy,Android,UPI,4.0,0,9
+SWGY00715,24,Chennai,2,177.62,359.68,87,Pizza,Android,Debit Card,3.6,0,0
+SWGY00716,49,Ahmedabad,3,185.37,585.6,59,North Indian,Web,UPI,4.0,0,3
+SWGY00717,32,Ahmedabad,6,145.11,947.34,78,Biryani,Android,,3.2,0,8
+SWGY00718,34,Delhi,2,202.38,365.57,35,South Indian,iOS,Wallet,3.3,1,11
+SWGY00719,58,Mumbai,3,108.48,326.92,81,North Indian,Web,Cash on Delivery,3.0,1,8
+SWGY00720,51,Kolkata,4,97.83,389.06,23,Healthy,Web,Debit Card,3.4,1,3
+SWGY00721,22,Pune,3,119.97,371.15,64,Burger,Android,Debit Card,2.3,1,8
+SWGY00722,44,Chennai,5,154.42,781.3,47,South Indian,Android,Credit Card,3.6,0,14
+SWGY00723,40,Mumbai,7,151.48,1100.02,85,North Indian,Web,Credit Card,3.5,1,11
+SWGY00724,57,Delhi,1,194.88,201.05,50,South Indian,iOS,UPI,3.9,1,5
+SWGY00725,31,Hyderabad,4,136.64,504.69,22,Desserts,iOS,Debit Card,3.8,1,0
+SWGY00726,32,Mumbai,7,147.81,1096.68,27,,Android,Wallet,4.6,0,9
+SWGY00727,50,Chennai,7,81.87,529.92,43,Pizza,Android,UPI,5.0,1,12
+SWGY00728,48,Mumbai,4,137.36,571.27,34,Healthy,Android,Credit Card,4.5,1,13
+SWGY00729,52,Bangalore,5,170.69,839.13,62,Chinese,Web,Debit Card,3.5,0,5
+SWGY00730,34,Ahmedabad,3,82.17,247.2,50,Chinese,iOS,Cash on Delivery,3.5,0,8
+SWGY00731,45,Ahmedabad,1,119.32,128.95,64,Healthy,Web,Cash on Delivery,4.3,1,12
+SWGY00732,36,Chennai,3,109.11,352.87,85,Burger,Web,Debit Card,2.8,1,1
+SWGY00733,40,Bangalore,2,85.88,182.67,27,Healthy,iOS,Wallet,3.6,0,5
+SWGY00734,49,Kolkata,3,147.1,442.18,76,Desserts,Web,Debit Card,3.7,1,1
+SWGY00735,57,Ahmedabad,4,105.44,441.69,49,,Android,Wallet,4.2,0,3
+SWGY00736,30,Delhi,1,184.03,184.51,37,Healthy,Web,Credit Card,4.2,1,14
+SWGY00737,37,Ahmedabad,3,198.71,640.2,88,South Indian,Web,,3.4,1,7
+SWGY00738,52,Pune,1,156.38,153.34,58,Chinese,iOS,Wallet,3.6,1,12
+SWGY00739,22,Kolkata,1,217.44,237.89,79,Burger,Web,Debit Card,4.1,1,6
+SWGY00740,26,Pune,2,143.07,310.87,62,South Indian,Web,Debit Card,3.3,1,10
+SWGY00741,46,Pune,2,151.87,318.42,64,Chinese,Android,Cash on Delivery,4.5,0,11
+SWGY00742,23,Delhi,4,218.49,835.41,42,Healthy,Web,Credit Card,4.2,0,12
+SWGY00743,42,Bangalore,5,112.42,520.68,88,Chinese,Android,,3.9,1,8
+SWGY00744,48,Pune,7,211.96,1588.95,25,Biryani,iOS,Debit Card,4.0,1,6
+SWGY00745,39,Kolkata,1,86.0,80.24,75,North Indian,Web,Credit Card,3.5,1,0
+SWGY00746,19,Ahmedabad,5,142.49,762.95,23,North Indian,iOS,Credit Card,3.4,0,1
+SWGY00747,22,Chennai,7,89.8,627.44,42,Pizza,Android,Cash on Delivery,3.5,0,5
+SWGY00748,44,Kolkata,7,182.09,1250.83,25,Desserts,iOS,Debit Card,4.1,0,6
+SWGY00749,42,Mumbai,4,165.18,713.99,51,Healthy,Android,Debit Card,3.9,0,2
+SWGY00750,25,Ahmedabad,7,178.93,1278.52,37,Healthy,Android,Credit Card,3.5,0,8
+SWGY00751,18,Delhi,7,132.43,941.19,34,Biryani,Android,Debit Card,4.2,0,12
+SWGY00752,37,Pune,1,131.73,133.28,59,Biryani,Android,Cash on Delivery,3.7,0,14
+SWGY00753,40,Chennai,1,86.34,84.12,25,Desserts,Web,Cash on Delivery,,0,6
+SWGY00754,49,Pune,6,128.99,818.17,82,Burger,Android,Cash on Delivery,4.0,1,13
+SWGY00755,28,Delhi,5,210.1,998.56,86,Chinese,Android,Debit Card,3.2,0,5
+SWGY00756,56,Kolkata,3,133.09,434.32,30,Pizza,Web,Debit Card,2.8,0,12
+SWGY00757,41,Mumbai,2,196.39,423.73,62,Biryani,iOS,Cash on Delivery,3.8,0,5
+SWGY00758,28,Ahmedabad,3,197.93,574.48,36,South Indian,Android,Wallet,3.4,0,0
+SWGY00759,46,Kolkata,5,132.25,691.62,23,North Indian,iOS,UPI,3.6,1,12
+SWGY00760,43,Mumbai,2,168.48,341.89,82,Healthy,Web,Credit Card,3.2,0,4
+SWGY00761,33,Hyderabad,3,93.35,270.96,87,North Indian,Android,Wallet,4.5,1,9
+SWGY00762,52,Pune,6,94.52,622.5,60,Biryani,Android,UPI,3.4,1,2
+SWGY00763,37,Ahmedabad,2,86.81,157.14,24,Biryani,iOS,Debit Card,3.5,1,6
+SWGY00764,20,Ahmedabad,1,161.34,153.36,51,South Indian,Web,Credit Card,4.0,0,9
+SWGY00765,18,Mumbai,3,139.65,420.63,89,South Indian,Android,Wallet,3.0,0,2
+SWGY00766,18,Hyderabad,2,156.72,314.83,54,North Indian,iOS,Credit Card,2.9,0,4
+SWGY00767,34,Chennai,6,152.95,934.02,41,Desserts,Android,Debit Card,4.0,1,6
+SWGY00768,19,Bangalore,7,129.03,948.66,84,North Indian,Android,UPI,3.5,1,13
+SWGY00769,46,Chennai,2,174.85,358.33,41,Biryani,Android,UPI,3.3,1,2
+SWGY00770,37,Ahmedabad,2,186.19,379.85,30,North Indian,Web,UPI,4.2,1,12
+SWGY00771,23,Ahmedabad,6,82.05,448.33,22,Healthy,Web,Wallet,3.3,0,12
+SWGY00772,25,Delhi,7,109.01,744.25,28,Desserts,Android,UPI,3.6,0,9
+SWGY00773,46,Mumbai,3,179.85,510.64,79,Biryani,Android,Wallet,3.3,0,1
+SWGY00774,50,Hyderabad,4,134.13,511.33,33,Biryani,Web,Wallet,4.0,1,5
+SWGY00775,20,Bangalore,3,172.75,523.88,37,North Indian,iOS,Cash on Delivery,4.6,1,7
+SWGY00776,52,Chennai,7,128.57,845.93,42,Chinese,Android,Wallet,2.7,0,3
+SWGY00777,22,Mumbai,5,134.71,645.77,66,Pizza,iOS,Credit Card,3.9,0,8
+SWGY00778,44,Kolkata,6,102.22,581.04,88,Biryani,Web,UPI,4.3,1,11
+SWGY00779,29,Delhi,3,116.15,379.71,66,Burger,Web,Wallet,3.5,0,11
+SWGY00780,37,Hyderabad,2,164.76,358.82,49,Burger,iOS,Debit Card,3.1,0,14
+SWGY00781,37,Delhi,6,140.64,862.41,44,Biryani,Web,Wallet,4.1,1,7
+SWGY00782,26,Ahmedabad,1,188.4,204.4,47,Pizza,Android,Wallet,4.4,1,6
+SWGY00783,56,Delhi,7,199.36,1475.31,44,Chinese,iOS,Cash on Delivery,4.3,1,13
+SWGY00784,21,Bangalore,3,155.83,475.9,77,Biryani,iOS,Credit Card,4.0,0,6
+SWGY00785,36,Ahmedabad,6,186.16,1006.69,60,Healthy,iOS,Debit Card,3.9,1,2
+SWGY00786,55,Chennai,3,122.97,389.01,44,Pizza,Android,Cash on Delivery,3.3,0,13
+SWGY00787,44,Chennai,6,138.1,862.13,67,Pizza,Android,Credit Card,4.3,0,5
+SWGY00788,30,Kolkata,2,179.79,367.87,29,North Indian,Web,Wallet,4.3,1,12
+SWGY00789,30,Ahmedabad,1,134.07,141.05,30,Chinese,iOS,Debit Card,3.1,0,12
+SWGY00790,39,Ahmedabad,1,162.39,162.81,40,Healthy,Web,Credit Card,4.0,1,4
+SWGY00791,45,Hyderabad,5,105.95,551.38,64,Desserts,iOS,Cash on Delivery,4.2,1,0
+SWGY00792,39,Ahmedabad,6,163.97,1069.43,26,North Indian,Web,Wallet,4.3,0,10
+SWGY00793,36,Bangalore,3,200.61,586.89,83,Burger,iOS,Wallet,3.8,0,2
+SWGY00794,25,Kolkata,1,201.61,210.0,83,Healthy,Android,UPI,3.3,1,12
+SWGY00795,25,Hyderabad,7,181.41,1263.68,21,Burger,Web,Cash on Delivery,3.5,1,11
+SWGY00796,59,Bangalore,1,184.41,190.84,61,Healthy,Web,Debit Card,3.2,1,0
+SWGY00797,43,Delhi,4,158.11,665.69,73,Healthy,Web,Wallet,3.8,1,3
+SWGY00798,43,Chennai,4,161.85,588.56,35,Chinese,Web,UPI,3.7,1,9
+SWGY00799,40,Kolkata,1,98.71,101.61,37,Pizza,iOS,Credit Card,5.0,1,2
+SWGY00800,30,Pune,6,142.14,806.23,78,Healthy,Android,Wallet,4.3,0,10
+SWGY00801,45,Chennai,5,143.11,739.88,35,Chinese,Web,,4.4,0,3
+SWGY00802,26,Mumbai,1,214.19,212.83,25,Desserts,Web,Wallet,4.1,0,8
+SWGY00803,37,Chennai,2,140.35,296.06,76,Biryani,Android,Credit Card,3.6,0,2
+SWGY00804,36,Chennai,3,156.91,435.27,66,Biryani,iOS,Cash on Delivery,3.6,1,11
+SWGY00805,56,Ahmedabad,5,154.66,792.81,67,Pizza,iOS,Credit Card,3.7,0,5
+SWGY00806,29,Bangalore,2,169.15,323.3,61,Chinese,Web,Credit Card,3.9,0,5
+SWGY00807,32,Ahmedabad,5,184.75,988.98,79,Desserts,Web,Wallet,4.0,1,6
+SWGY00808,48,Ahmedabad,2,111.51,242.12,23,,iOS,Wallet,3.8,0,8
+SWGY00809,31,Pune,3,154.02,507.94,21,,Android,Credit Card,3.6,1,11
+SWGY00810,28,Pune,3,195.63,621.63,78,Healthy,Android,Cash on Delivery,3.4,1,6
+SWGY00811,43,Kolkata,4,144.84,608.74,46,Chinese,Web,Debit Card,3.0,1,13
+SWGY00812,59,Ahmedabad,6,118.98,673.28,46,Healthy,Android,UPI,4.6,1,0
+SWGY00813,44,Pune,2,171.66,332.06,26,Biryani,Web,Credit Card,5.0,1,14
+SWGY00814,28,Hyderabad,4,195.33,775.95,82,,Web,Cash on Delivery,4.5,0,7
+SWGY00815,55,Hyderabad,2,88.84,187.39,65,Biryani,iOS,Credit Card,3.0,0,4
+SWGY00816,51,Kolkata,4,188.75,817.66,82,,Web,UPI,4.3,0,8
+SWGY00817,36,Hyderabad,3,195.03,548.72,31,South Indian,Android,Debit Card,4.4,1,9
+SWGY00818,23,Kolkata,5,144.61,784.15,32,Desserts,Android,Debit Card,3.6,0,12
+SWGY00819,55,Mumbai,7,217.66,1583.25,62,Burger,Web,Credit Card,4.1,0,14
+SWGY00820,59,Pune,4,190.14,777.41,36,South Indian,iOS,UPI,3.5,0,11
+SWGY00821,45,Ahmedabad,2,188.31,354.02,82,Biryani,Web,Credit Card,4.7,0,4
+SWGY00822,18,Kolkata,2,184.7,336.56,55,North Indian,Android,Wallet,4.0,1,4
+SWGY00823,52,Kolkata,7,101.09,717.29,27,,Web,Debit Card,3.2,0,14
+SWGY00824,57,Bangalore,6,110.41,682.55,88,Healthy,Web,Cash on Delivery,4.2,1,11
+SWGY00825,25,Ahmedabad,3,144.96,409.72,55,North Indian,Android,Cash on Delivery,4.4,1,11
+SWGY00826,24,Mumbai,2,116.96,236.56,47,South Indian,iOS,Cash on Delivery,3.9,0,13
+SWGY00827,28,Bangalore,1,138.13,147.98,66,Biryani,Android,UPI,4.1,1,1
+SWGY00828,56,Pune,5,204.38,1090.41,49,Biryani,iOS,UPI,3.8,1,11
+SWGY00829,21,Delhi,4,195.41,848.43,42,Desserts,Web,Debit Card,3.1,1,10
+SWGY00830,42,Ahmedabad,6,168.21,982.16,35,Biryani,Android,UPI,3.7,1,2
+SWGY00831,29,Delhi,7,200.14,1349.98,33,Burger,Android,Wallet,4.1,1,9
+SWGY00832,43,Ahmedabad,5,189.73,995.96,71,Pizza,iOS,Debit Card,3.7,1,8
+SWGY00833,55,Mumbai,3,140.06,414.38,56,North Indian,iOS,Debit Card,4.3,1,6
+SWGY00834,29,Bangalore,6,108.15,595.37,48,Biryani,Android,Wallet,3.6,0,0
+SWGY00835,54,Kolkata,4,151.99,581.54,86,Biryani,Web,Wallet,3.6,0,2
+SWGY00836,41,Bangalore,4,183.07,720.36,34,South Indian,Android,Wallet,4.3,1,11
+SWGY00837,33,Delhi,7,141.1,946.71,66,Desserts,Web,Credit Card,,1,1
+SWGY00838,30,Ahmedabad,1,173.35,167.53,65,Biryani,Web,Cash on Delivery,3.6,0,0
+SWGY00839,42,Chennai,7,93.21,625.53,71,Biryani,Web,Cash on Delivery,4.4,0,8
+SWGY00840,21,Pune,3,184.72,503.35,38,,Web,Debit Card,3.4,0,7
+SWGY00841,28,Kolkata,6,193.78,1194.56,40,Biryani,iOS,Wallet,3.4,0,14
+SWGY00842,49,Delhi,6,178.96,1094.64,83,Burger,iOS,UPI,2.1,1,4
+SWGY00843,24,Pune,2,215.42,444.05,56,Pizza,Android,Wallet,3.5,1,10
+SWGY00844,28,Kolkata,1,195.73,183.69,46,Healthy,iOS,Debit Card,4.6,0,11
+SWGY00845,45,Pune,1,206.43,198.0,74,Desserts,Android,Cash on Delivery,,0,1
+SWGY00846,58,Ahmedabad,6,210.7,1294.44,48,Burger,Android,Credit Card,3.2,0,0
+SWGY00847,40,Mumbai,6,192.19,1176.11,39,Pizza,Web,Wallet,4.1,0,6
+SWGY00848,40,Delhi,5,174.4,873.09,44,Pizza,Android,Cash on Delivery,2.5,1,12
+SWGY00849,45,Hyderabad,5,80.8,391.92,89,Burger,iOS,,3.5,0,10
+SWGY00850,43,Chennai,5,145.22,786.04,82,Desserts,iOS,Debit Card,4.5,0,10
+SWGY00851,42,Hyderabad,1,159.96,154.84,55,Desserts,Android,Cash on Delivery,5.0,0,14
+SWGY00852,46,Delhi,2,122.56,242.95,21,South Indian,Web,Cash on Delivery,4.0,1,1
+SWGY00853,36,Kolkata,4,124.53,515.88,41,Desserts,Android,Wallet,3.2,1,0
+SWGY00854,50,Delhi,5,214.56,1082.04,35,Burger,Android,UPI,3.2,1,1
+SWGY00855,53,Delhi,2,204.84,397.13,37,Biryani,iOS,Wallet,3.9,0,6
+SWGY00856,31,Ahmedabad,7,198.89,1374.28,88,Burger,iOS,Credit Card,4.0,0,6
+SWGY00857,31,Bangalore,3,136.84,434.7,73,Burger,Web,Cash on Delivery,,0,9
+SWGY00858,52,Chennai,5,81.92,391.41,49,Healthy,iOS,Credit Card,4.4,1,5
+SWGY00859,47,Mumbai,7,91.23,592.93,64,North Indian,Android,Credit Card,3.9,1,4
+SWGY00860,45,Mumbai,4,123.71,476.34,38,Biryani,iOS,UPI,3.6,0,2
+SWGY00861,34,Pune,3,82.2,263.85,53,Chinese,iOS,Wallet,5.0,0,13
+SWGY00862,20,Mumbai,3,82.4,226.88,32,North Indian,iOS,Debit Card,4.2,1,11
+SWGY00863,33,Chennai,4,208.32,915.24,62,Pizza,iOS,Credit Card,3.4,0,2
+SWGY00864,47,Pune,5,178.86,901.64,81,Healthy,Web,Credit Card,3.7,0,10
+SWGY00865,46,Pune,1,123.25,135.21,41,Pizza,iOS,Credit Card,3.3,0,12
+SWGY00866,32,Kolkata,4,98.57,428.9,71,Chinese,Android,Credit Card,,1,11
+SWGY00867,42,Bangalore,4,151.63,600.79,71,Biryani,iOS,Debit Card,4.0,0,8
+SWGY00868,55,Hyderabad,4,80.75,303.52,55,Burger,Web,Wallet,4.9,0,3
+SWGY00869,59,Kolkata,3,211.38,591.63,38,Biryani,Web,UPI,2.8,0,8
+SWGY00870,55,Bangalore,2,138.07,261.79,57,Healthy,Web,Credit Card,3.8,0,3
+SWGY00871,40,Bangalore,7,136.33,994.39,89,Biryani,Android,Cash on Delivery,3.4,1,1
+SWGY00872,42,Bangalore,1,134.68,128.57,76,Desserts,Android,Debit Card,4.1,1,14
+SWGY00873,59,Delhi,5,89.71,434.3,39,Burger,iOS,UPI,3.7,1,3
+SWGY00874,24,Kolkata,5,169.37,838.15,28,Pizza,Android,Cash on Delivery,3.0,0,5
+SWGY00875,39,Hyderabad,7,182.62,1383.99,51,Desserts,Android,Cash on Delivery,3.2,1,5
+SWGY00876,34,Ahmedabad,2,174.66,327.62,23,Desserts,iOS,,3.3,0,4
+SWGY00877,35,Bangalore,4,99.38,358.17,69,Desserts,Android,Credit Card,4.6,1,14
+SWGY00878,58,Hyderabad,1,161.04,146.87,24,Chinese,iOS,Wallet,4.6,0,14
+SWGY00879,27,Ahmedabad,5,159.73,863.29,39,Burger,iOS,Credit Card,3.6,1,0
+SWGY00880,27,Chennai,7,201.58,1452.67,56,Chinese,Android,Cash on Delivery,4.5,1,2
+SWGY00881,24,Ahmedabad,6,133.08,762.22,41,Chinese,Android,UPI,3.7,1,4
+SWGY00882,55,Chennai,7,132.01,864.4,77,Desserts,iOS,Credit Card,3.6,0,5
+SWGY00883,44,Mumbai,5,166.59,798.7,87,Chinese,Android,UPI,3.8,0,13
+SWGY00884,50,Ahmedabad,4,168.63,622.56,63,North Indian,iOS,Credit Card,4.0,0,0
+SWGY00885,18,Chennai,6,145.7,951.4,53,North Indian,Android,Wallet,3.5,1,13
+SWGY00886,51,Bangalore,2,142.03,300.2,61,South Indian,Web,Wallet,3.8,0,13
+SWGY00887,21,Delhi,1,149.18,148.06,28,North Indian,Android,Credit Card,,0,8
+SWGY00888,34,Ahmedabad,2,200.55,430.37,26,North Indian,Web,,3.9,0,13
+SWGY00889,21,Pune,2,144.56,274.64,87,Healthy,Android,Wallet,3.8,0,2
+SWGY00890,43,Chennai,7,211.59,1545.45,38,Chinese,iOS,UPI,4.1,0,9
+SWGY00891,21,Kolkata,1,150.56,161.28,50,Biryani,Web,Wallet,4.2,0,12
+SWGY00892,18,Chennai,1,212.89,206.79,54,South Indian,Web,Credit Card,3.8,1,2
+SWGY00893,24,Ahmedabad,5,196.6,1033.6,76,Chinese,iOS,UPI,3.5,1,10
+SWGY00894,47,Chennai,5,130.74,626.91,80,North Indian,Web,Credit Card,3.9,0,1
+SWGY00895,26,Hyderabad,1,200.91,192.83,50,Biryani,Android,Debit Card,2.8,1,7
+SWGY00896,52,Kolkata,6,95.41,527.46,72,Desserts,iOS,Credit Card,3.7,1,14
+SWGY00897,25,Ahmedabad,3,209.51,620.98,51,Burger,Web,,2.3,0,12
+SWGY00898,41,Delhi,5,168.43,880.84,85,North Indian,Android,Cash on Delivery,2.8,0,2
+SWGY00899,36,Hyderabad,3,87.61,285.99,78,Desserts,Web,Wallet,2.7,1,5
+SWGY00900,53,Kolkata,7,170.2,1216.1,29,Desserts,iOS,Wallet,4.4,0,1
+SWGY00901,44,Pune,6,216.39,1392.66,21,North Indian,Android,UPI,3.8,1,6
+SWGY00902,49,Chennai,1,89.77,95.56,85,North Indian,Android,Debit Card,3.0,1,12
+SWGY00903,31,Chennai,6,157.66,884.14,79,Healthy,Android,UPI,4.1,1,3
+SWGY00904,35,Mumbai,5,184.69,920.84,36,North Indian,iOS,Credit Card,4.4,0,8
+SWGY00905,45,Kolkata,2,193.44,357.23,35,North Indian,Android,Cash on Delivery,4.1,1,13
+SWGY00906,46,Chennai,7,137.94,1000.73,35,Pizza,Android,Wallet,3.7,0,9
+SWGY00907,33,Mumbai,1,108.58,118.35,65,Pizza,iOS,Cash on Delivery,3.9,0,8
+SWGY00908,52,Mumbai,4,85.93,318.76,58,North Indian,Web,Cash on Delivery,4.3,0,6
+SWGY00909,48,Ahmedabad,7,161.16,1180.9,50,Healthy,Web,Credit Card,3.5,0,14
+SWGY00910,21,Chennai,3,143.41,441.6,20,Chinese,Web,Credit Card,3.8,0,11
+SWGY00911,54,Hyderabad,6,212.82,1298.3,30,South Indian,Web,Cash on Delivery,3.6,1,7
+SWGY00912,34,Pune,1,88.48,86.54,23,South Indian,Web,Wallet,2.8,0,2
+SWGY00913,56,Hyderabad,7,175.96,1196.0,45,,iOS,Credit Card,4.3,0,10
+SWGY00914,43,Hyderabad,6,83.5,455.41,69,Biryani,Web,Wallet,5.0,0,4
+SWGY00915,56,Chennai,1,104.0,98.13,31,Biryani,iOS,Credit Card,3.3,0,1
+SWGY00916,58,Bangalore,5,143.5,647.93,84,Pizza,iOS,Wallet,4.4,0,9
+SWGY00917,21,Delhi,7,143.68,1022.15,66,Burger,Android,Wallet,3.3,1,6
+SWGY00918,47,Mumbai,5,176.0,810.62,72,Pizza,Android,Debit Card,3.9,0,12
+SWGY00919,47,Chennai,7,207.43,1560.33,21,Healthy,Android,Credit Card,4.7,0,7
+SWGY00920,39,Ahmedabad,5,169.46,851.24,43,South Indian,iOS,Debit Card,3.5,1,8
+SWGY00921,28,Mumbai,6,213.49,1332.13,23,Burger,Web,Cash on Delivery,3.8,0,10
+SWGY00922,19,Pune,4,203.43,799.2,38,Healthy,Web,,2.7,1,10
+SWGY00923,29,Bangalore,7,161.83,1146.53,45,Desserts,iOS,Wallet,3.4,1,6
+SWGY00924,47,Delhi,7,196.73,1499.03,59,Biryani,Android,UPI,2.7,1,9
+SWGY00925,53,Chennai,5,169.96,778.89,69,Biryani,Android,Credit Card,4.1,1,14
+SWGY00926,35,Pune,1,91.0,86.52,62,Pizza,iOS,Cash on Delivery,4.3,0,9
+SWGY00927,43,Kolkata,7,183.68,1357.75,86,South Indian,Android,Cash on Delivery,3.7,0,12
+SWGY00928,24,Bangalore,5,93.29,429.0,31,,iOS,Credit Card,4.0,1,7
+SWGY00929,18,Hyderabad,2,163.17,298.65,86,South Indian,Android,UPI,3.6,1,11
+SWGY00930,43,Bangalore,5,178.37,867.15,46,Healthy,iOS,UPI,4.2,0,8
+SWGY00931,40,Pune,6,89.31,492.17,73,Healthy,Web,Credit Card,3.9,1,5
+SWGY00932,43,Chennai,4,112.31,456.89,85,Healthy,Web,Wallet,2.6,1,11
+SWGY00933,23,Bangalore,2,208.19,393.59,68,Desserts,Web,Wallet,4.4,1,11
+SWGY00934,23,Chennai,6,166.28,1076.66,35,North Indian,iOS,Cash on Delivery,3.6,0,9
+SWGY00935,25,Ahmedabad,6,114.48,725.83,21,North Indian,Android,Credit Card,3.0,1,1
+SWGY00936,41,Chennai,6,176.7,1102.52,79,Chinese,Android,Wallet,3.5,0,1
+SWGY00937,39,Pune,1,163.55,167.37,73,South Indian,Android,UPI,2.7,0,3
+SWGY00938,36,Delhi,6,150.22,966.84,49,Desserts,Android,Credit Card,3.1,0,14
+SWGY00939,54,Ahmedabad,1,216.67,204.67,57,Healthy,Android,Cash on Delivery,3.9,1,8
+SWGY00940,35,Delhi,6,175.68,1132.76,47,Burger,Web,Wallet,3.9,1,6
+SWGY00941,48,Bangalore,3,132.56,420.71,44,South Indian,iOS,Wallet,4.0,0,1
+SWGY00942,54,Hyderabad,2,192.01,403.08,29,North Indian,Android,UPI,3.8,0,7
+SWGY00943,47,Kolkata,3,203.84,619.02,79,Biryani,iOS,Wallet,3.4,0,10
+SWGY00944,59,Pune,6,97.53,555.49,61,Biryani,Android,,3.8,1,6
+SWGY00945,50,Delhi,2,108.08,212.85,59,Desserts,iOS,UPI,,1,8
+SWGY00946,27,Kolkata,2,110.27,233.49,61,Pizza,iOS,UPI,2.8,0,7
+SWGY00947,54,Mumbai,7,176.77,1121.51,66,North Indian,iOS,Cash on Delivery,3.3,0,2
+SWGY00948,29,Chennai,4,164.43,694.8,56,South Indian,iOS,Credit Card,4.3,1,0
+SWGY00949,47,Delhi,3,166.66,473.98,41,Pizza,Web,Wallet,4.8,0,1
+SWGY00950,44,Ahmedabad,4,211.71,786.59,76,North Indian,iOS,Wallet,4.2,1,14
+SWGY00951,56,Pune,2,188.63,348.26,46,Chinese,Android,UPI,4.7,1,13
+SWGY00952,26,Chennai,1,97.91,88.65,60,Burger,Web,Cash on Delivery,3.9,0,12
+SWGY00953,38,Kolkata,2,128.65,258.52,53,North Indian,Web,Wallet,4.8,0,1
+SWGY00954,29,Pune,4,140.96,532.05,51,Biryani,iOS,Cash on Delivery,5.0,1,3
+SWGY00955,46,Delhi,3,135.43,446.08,85,Chinese,Android,Debit Card,2.8,1,5
+SWGY00956,50,Hyderabad,6,173.7,1057.74,31,Healthy,iOS,UPI,,1,3
+SWGY00957,32,Ahmedabad,7,204.87,1330.2,59,South Indian,iOS,Wallet,3.9,1,8
+SWGY00958,19,Mumbai,7,122.85,892.39,29,Pizza,iOS,Cash on Delivery,3.5,1,3
+SWGY00959,56,Pune,7,157.26,1188.41,67,Chinese,Android,Credit Card,4.1,0,5
+SWGY00960,35,Hyderabad,6,190.52,1199.16,39,Biryani,iOS,Cash on Delivery,3.8,1,5
+SWGY00961,20,Delhi,7,138.27,885.9,58,Healthy,Android,Cash on Delivery,3.4,1,9
+SWGY00962,24,Ahmedabad,3,103.54,335.2,79,Burger,iOS,Debit Card,3.8,1,10
+SWGY00963,35,Chennai,6,146.49,930.63,85,Healthy,iOS,Wallet,4.5,0,9
+SWGY00964,55,Kolkata,7,87.73,572.15,84,Chinese,iOS,Wallet,3.9,0,0
+SWGY00965,54,Delhi,6,211.93,1157.61,70,South Indian,iOS,UPI,4.2,1,7
+SWGY00966,50,Bangalore,4,90.47,366.05,55,Burger,Android,Cash on Delivery,3.6,1,11
+SWGY00967,48,Mumbai,3,141.38,394.97,43,North Indian,iOS,Credit Card,4.1,0,2
+SWGY00968,28,Mumbai,5,154.18,822.51,46,South Indian,Web,Debit Card,3.1,0,14
+SWGY00969,21,Chennai,1,217.94,211.77,21,Healthy,Android,Cash on Delivery,3.5,0,12
+SWGY00970,35,Ahmedabad,7,103.24,782.38,50,Biryani,Android,Credit Card,3.7,0,5
+SWGY00971,21,Delhi,1,96.02,97.28,76,South Indian,Web,UPI,3.0,1,2
+SWGY00972,51,Delhi,6,81.22,456.39,85,Burger,Web,Debit Card,3.3,0,14
+SWGY00973,46,Hyderabad,1,101.78,94.44,48,Healthy,Android,Wallet,4.0,1,10
+SWGY00974,41,Bangalore,3,109.02,332.06,34,Burger,Android,Wallet,3.9,1,1
+SWGY00975,39,Kolkata,3,168.28,531.29,31,North Indian,Web,Cash on Delivery,4.3,0,14
+SWGY00976,19,Ahmedabad,2,110.76,233.99,47,Pizza,iOS,Debit Card,3.4,0,4
+SWGY00977,23,Pune,7,82.87,554.09,43,Desserts,Web,Credit Card,,0,13
+SWGY00978,59,Kolkata,2,195.73,368.3,40,Desserts,iOS,UPI,3.4,0,0
+SWGY00979,42,Bangalore,1,131.18,118.5,29,Biryani,Web,UPI,4.2,1,8
+SWGY00980,38,Kolkata,5,129.52,670.8,37,Burger,Android,Wallet,4.5,1,10
+SWGY00981,33,Delhi,2,122.35,223.97,33,Healthy,Web,Wallet,4.1,1,6
+SWGY00982,48,Ahmedabad,2,216.55,426.24,53,Healthy,Android,UPI,4.4,0,2
+SWGY00983,31,Kolkata,3,103.82,317.78,77,Chinese,iOS,,3.8,1,3
+SWGY00984,56,Chennai,5,205.75,1118.7,41,Healthy,Web,UPI,4.3,0,12
+SWGY00985,45,Mumbai,6,188.75,1089.89,89,,iOS,Cash on Delivery,3.8,1,5
+SWGY00986,49,Pune,1,90.71,86.17,55,Pizza,Web,Credit Card,3.2,0,2
+SWGY00987,45,Hyderabad,2,218.14,449.74,64,Biryani,Web,Debit Card,3.9,1,11
+SWGY00988,26,Ahmedabad,5,117.99,604.03,55,South Indian,iOS,Cash on Delivery,3.2,1,6
+SWGY00989,39,Ahmedabad,7,93.8,634.56,41,South Indian,Web,Debit Card,5.0,0,12
+SWGY00990,49,Hyderabad,5,196.1,1064.47,80,Pizza,Android,UPI,3.6,1,5
+SWGY00991,22,Pune,1,178.93,191.28,75,Chinese,iOS,Credit Card,4.2,1,8
+SWGY00992,40,Delhi,5,166.41,786.12,52,Healthy,iOS,Cash on Delivery,3.8,0,11
+SWGY00993,22,Pune,5,101.84,482.62,64,Chinese,Android,Wallet,3.1,0,14
+SWGY00994,59,Pune,5,146.99,736.76,55,Healthy,iOS,Debit Card,2.7,0,4
+SWGY00995,49,Mumbai,7,189.28,1397.44,39,Burger,Web,Debit Card,4.2,0,3
+SWGY00996,27,Kolkata,2,122.51,222.67,37,Burger,Android,Wallet,4.7,0,2
+SWGY00997,56,Chennai,1,123.64,128.42,57,South Indian,Web,Cash on Delivery,3.4,1,9
+SWGY00998,32,Hyderabad,7,80.44,579.77,86,South Indian,Web,Wallet,2.8,0,0
+SWGY00999,24,Delhi,5,104.39,493.94,42,North Indian,Web,Debit Card,3.6,1,2
+SWGY01000,46,Ahmedabad,5,202.56,1049.52,35,Pizza,Web,Wallet,3.2,1,2
+SWGY01001,27,Delhi,6,287.94,1716.86,35,,Web,Debit Card,3.4,0,6
+SWGY01002,29,Hyderabad,10,251.51,2618.55,43,Burger,Web,Cash on Delivery,4.2,1,6
+SWGY01003,32,Mumbai,6,219.83,1430.37,39,Pizza,Android,Credit Card,3.8,1,12
+SWGY01004,33,Mumbai,6,149.34,831.89,30,South Indian,Android,Cash on Delivery,3.3,0,14
+SWGY01005,30,Pune,5,214.09,1028.54,26,Chinese,iOS,Wallet,4.2,1,11
+SWGY01006,23,Hyderabad,7,201.51,1308.78,42,South Indian,Android,Wallet,4.2,0,0
+SWGY01007,29,Bangalore,8,189.65,1551.2,19,Chinese,Android,Cash on Delivery,3.6,0,2
+SWGY01008,32,Hyderabad,10,288.1,2769.41,21,Healthy,Android,Credit Card,3.9,0,12
+SWGY01009,31,Delhi,6,281.17,1628.33,25,Desserts,Android,Debit Card,4.1,1,7
+SWGY01010,42,Hyderabad,9,255.47,2101.96,41,Healthy,Android,Wallet,4.1,1,8
+SWGY01011,41,Hyderabad,7,335.89,2280.62,24,South Indian,Android,Wallet,3.8,1,6
+SWGY01012,29,Hyderabad,10,200.47,2150.0,36,North Indian,iOS,Cash on Delivery,4.7,1,6
+SWGY01013,50,Pune,9,176.07,1500.07,37,South Indian,Android,Debit Card,4.1,0,11
+SWGY01014,33,Bangalore,8,270.86,2251.45,26,Burger,Web,Debit Card,3.5,1,14
+SWGY01015,35,Mumbai,8,165.73,1360.19,11,South Indian,iOS,Wallet,3.5,0,10
+SWGY01016,42,Chennai,6,192.45,1238.66,16,Burger,Android,Debit Card,3.5,1,7
+SWGY01017,43,Bangalore,6,171.66,954.21,22,,Web,Cash on Delivery,4.2,1,5
+SWGY01018,42,Bangalore,11,135.91,1637.75,24,North Indian,Android,Credit Card,3.4,1,10
+SWGY01019,51,Chennai,11,310.32,3469.98,34,Pizza,Web,UPI,3.5,1,2
+SWGY01020,41,Bangalore,10,178.54,1962.37,32,Healthy,iOS,Credit Card,4.4,1,14
+SWGY01021,45,Delhi,5,228.8,1238.13,31,Healthy,iOS,,3.9,0,0
+SWGY01022,44,Mumbai,7,129.96,859.07,35,South Indian,Web,Credit Card,4.5,1,6
+SWGY01023,28,Bangalore,10,280.85,2559.18,42,Biryani,Android,UPI,4.3,1,0
+SWGY01024,30,Mumbai,7,196.03,1305.14,20,Chinese,Android,Credit Card,3.1,1,0
+SWGY01025,22,Pune,6,291.29,1757.37,19,Healthy,iOS,Wallet,3.7,1,8
+SWGY01026,47,Hyderabad,8,214.85,1605.93,34,Chinese,Web,Cash on Delivery,4.4,0,12
+SWGY01027,43,Pune,6,165.02,924.29,33,Chinese,iOS,Debit Card,3.1,1,9
+SWGY01028,31,Mumbai,8,238.03,1890.0,42,Pizza,Web,Wallet,4.1,0,6
+SWGY01029,27,Bangalore,11,150.02,1496.14,26,Pizza,iOS,Wallet,3.8,1,12
+SWGY01030,38,Chennai,10,221.32,2045.87,33,Pizza,iOS,UPI,2.7,0,10
+SWGY01031,45,Mumbai,11,192.98,2087.06,11,Desserts,Web,Credit Card,3.9,0,12
+SWGY01032,31,Bangalore,8,329.75,2407.51,41,Chinese,iOS,Cash on Delivery,3.3,0,3
+SWGY01033,29,Kolkata,6,134.01,787.48,33,South Indian,Android,UPI,3.1,0,5
+SWGY01034,42,Delhi,11,279.62,3059.87,18,Chinese,Web,UPI,3.8,0,0
+SWGY01035,27,Delhi,4,162.03,641.81,13,Healthy,Web,Credit Card,2.6,1,6
+SWGY01036,42,Ahmedabad,7,193.38,1453.61,26,Pizza,Web,Cash on Delivery,3.4,0,11
+SWGY01037,45,Ahmedabad,9,215.57,1951.78,26,Healthy,Web,Wallet,5.0,1,14
+SWGY01038,54,Pune,8,328.84,2613.9,39,Pizza,iOS,Cash on Delivery,4.2,0,5
+SWGY01039,39,Delhi,8,175.79,1381.23,20,Desserts,Android,UPI,3.3,0,3
+SWGY01040,49,Ahmedabad,4,141.0,599.83,30,South Indian,iOS,UPI,4.6,1,6
+SWGY01041,53,Hyderabad,10,193.3,2085.71,30,Burger,Android,,3.2,0,2
+SWGY01042,33,Mumbai,10,144.08,1542.54,27,,Android,Credit Card,3.5,0,0
+SWGY01043,48,Chennai,10,149.58,1547.69,38,Biryani,Web,Debit Card,3.1,0,3
+SWGY01044,31,Ahmedabad,9,251.99,2103.39,33,Desserts,Web,UPI,4.0,0,2
+SWGY01045,53,Mumbai,5,134.01,640.14,19,Biryani,Web,,4.6,1,0
+SWGY01046,47,Mumbai,4,127.11,462.29,26,Desserts,Android,UPI,3.2,0,1
+SWGY01047,46,Ahmedabad,9,284.32,2779.32,27,South Indian,Android,Cash on Delivery,2.6,0,10
+SWGY01048,32,Kolkata,11,203.18,2306.84,29,,Web,Cash on Delivery,4.5,1,4
+SWGY01049,44,Kolkata,4,148.84,624.68,27,Pizza,Android,Wallet,4.7,1,14
+SWGY01050,44,Delhi,8,178.33,1372.88,26,North Indian,iOS,Wallet,2.6,0,7
+SWGY01051,50,Ahmedabad,7,267.68,2003.29,18,Healthy,Web,Debit Card,4.1,0,0
+SWGY01052,52,Ahmedabad,4,183.37,698.23,23,Burger,iOS,Wallet,3.9,1,3
+SWGY01053,28,Delhi,5,233.74,1052.21,38,Healthy,iOS,UPI,3.3,0,13
+SWGY01054,54,Delhi,6,147.99,865.99,40,Burger,iOS,Credit Card,3.0,1,3
+SWGY01055,42,Pune,11,255.26,2847.61,13,Desserts,iOS,Cash on Delivery,4.4,0,4
+SWGY01056,23,Bangalore,9,192.7,1726.89,27,Burger,Web,Cash on Delivery,3.9,1,6
+SWGY01057,39,Delhi,11,264.2,3116.69,29,Healthy,iOS,UPI,4.0,1,12
+SWGY01058,54,Bangalore,11,305.93,3099.66,18,Chinese,Web,Credit Card,3.4,1,11
+SWGY01059,41,Chennai,4,260.68,1053.94,22,Pizza,Web,Wallet,3.3,0,7
+SWGY01060,39,Pune,4,188.02,754.04,24,Burger,iOS,Debit Card,2.3,0,14
+SWGY01061,45,Kolkata,5,178.82,855.01,36,Biryani,Android,Credit Card,3.7,0,5
+SWGY01062,29,Chennai,7,195.31,1455.25,24,Desserts,Android,UPI,4.7,0,0
+SWGY01063,51,Ahmedabad,4,157.86,663.38,37,Burger,iOS,Wallet,3.3,1,6
+SWGY01064,31,Kolkata,4,161.67,676.8,28,Chinese,iOS,Wallet,2.9,1,2
+SWGY01065,44,Delhi,7,301.86,2271.99,35,Healthy,Android,Wallet,4.1,1,14
+SWGY01066,32,Delhi,5,208.49,1088.89,35,Burger,Web,Credit Card,4.2,0,12
+SWGY01067,23,Hyderabad,9,220.28,1876.18,34,Pizza,Web,Wallet,3.4,0,12
+SWGY01068,47,Kolkata,11,256.63,2939.0,35,Desserts,Web,Credit Card,3.6,0,12
+SWGY01069,54,Ahmedabad,9,255.62,2212.1,35,Biryani,Web,UPI,4.0,1,5
+SWGY01070,34,Hyderabad,4,135.5,514.04,37,Burger,iOS,Debit Card,3.7,0,14
+SWGY01071,46,Kolkata,7,311.25,1992.71,27,Healthy,Android,Credit Card,4.4,0,7
+SWGY01072,25,Pune,4,160.79,674.53,41,Pizza,iOS,UPI,5.0,1,6
+SWGY01073,40,Ahmedabad,10,286.31,2983.89,12,Healthy,iOS,Credit Card,2.8,1,9
+SWGY01074,39,Kolkata,6,297.71,1691.43,11,Burger,Web,UPI,4.5,0,5
+SWGY01075,51,Kolkata,9,284.43,2687.52,42,South Indian,Android,Debit Card,3.9,1,8
+SWGY01076,40,Delhi,10,253.16,2743.21,28,Biryani,Android,Cash on Delivery,4.6,0,8
+SWGY01077,44,Pune,8,123.36,909.51,26,Chinese,Web,Debit Card,4.2,1,0
+SWGY01078,37,Kolkata,6,202.89,1152.22,42,North Indian,iOS,Cash on Delivery,3.8,1,0
+SWGY01079,22,Pune,4,259.11,1088.33,21,Desserts,iOS,Cash on Delivery,4.3,1,0
+SWGY01080,33,Chennai,5,209.11,998.42,12,Biryani,iOS,Wallet,3.6,0,7
+SWGY01081,45,Pune,9,318.6,2938.9,35,Desserts,Android,Credit Card,3.3,0,11
+SWGY01082,29,Bangalore,8,191.02,1400.18,44,Pizza,iOS,Wallet,4.3,0,12
+SWGY01083,39,Ahmedabad,6,187.51,1114.32,17,South Indian,iOS,UPI,3.3,1,13
+SWGY01084,26,Delhi,9,181.18,1708.59,16,,iOS,UPI,4.2,1,11
+SWGY01085,47,Delhi,7,196.54,1427.1,25,Desserts,iOS,UPI,3.8,1,13
+SWGY01086,51,Delhi,5,248.2,1319.22,33,Chinese,iOS,Wallet,2.4,1,9
+SWGY01087,34,Delhi,6,282.61,1823.69,10,Pizza,Web,Debit Card,3.5,0,6
+SWGY01088,40,Kolkata,7,272.39,2010.91,34,Biryani,Web,Wallet,4.0,0,2
+SWGY01089,50,Delhi,10,305.78,3162.69,19,Pizza,Android,Wallet,3.6,0,12
+SWGY01090,24,Pune,4,323.76,1173.75,25,Chinese,Android,Debit Card,2.3,1,1
+SWGY01091,47,Bangalore,7,307.7,2168.95,25,Healthy,Android,Debit Card,4.6,1,3
+SWGY01092,33,Mumbai,6,124.36,677.16,17,Healthy,iOS,Debit Card,3.9,0,2
+SWGY01093,23,Pune,11,289.26,3377.92,38,South Indian,Web,Credit Card,4.1,1,6
+SWGY01094,32,Delhi,6,167.93,971.46,37,Desserts,iOS,Wallet,3.5,0,9
+SWGY01095,49,Kolkata,11,150.57,1676.99,15,Desserts,iOS,Credit Card,4.1,1,14
+SWGY01096,39,Pune,10,266.85,2550.81,25,Healthy,iOS,Cash on Delivery,4.9,1,14
+SWGY01097,34,Kolkata,4,193.54,817.9,29,Healthy,Web,Cash on Delivery,3.4,0,7
+SWGY01098,43,Mumbai,11,133.14,1577.71,25,North Indian,iOS,Wallet,4.8,0,5
+SWGY01099,33,Chennai,11,151.65,1634.39,16,Burger,Web,UPI,4.0,1,2
+SWGY01100,23,Chennai,7,120.21,902.58,23,South Indian,Web,Debit Card,3.3,0,5
+SWGY01101,28,Pune,7,327.74,2187.32,35,South Indian,Android,Credit Card,5.0,0,14
+SWGY01102,47,Delhi,4,125.66,506.13,35,Biryani,Android,Cash on Delivery,4.0,1,1
+SWGY01103,47,Hyderabad,7,168.17,1261.69,23,Burger,iOS,Wallet,4.2,1,14
+SWGY01104,45,Bangalore,9,215.74,1874.05,16,Chinese,Android,UPI,3.6,1,11
+SWGY01105,33,Ahmedabad,4,202.01,881.42,42,North Indian,iOS,Wallet,3.3,0,6
+SWGY01106,37,Hyderabad,5,329.7,1523.82,35,Healthy,Web,UPI,3.9,1,13
+SWGY01107,44,Delhi,11,129.27,1284.94,29,Burger,iOS,Wallet,4.7,1,10
+SWGY01108,30,Pune,6,237.81,1542.18,12,Healthy,Web,Debit Card,3.6,1,9
+SWGY01109,53,Pune,5,276.51,1263.28,13,South Indian,iOS,Debit Card,3.8,1,13
+SWGY01110,36,Delhi,11,334.29,4038.95,35,North Indian,Android,UPI,4.7,1,6
+SWGY01111,34,Chennai,9,262.69,2577.6,20,South Indian,Web,Wallet,3.6,0,3
+SWGY01112,26,Hyderabad,11,304.86,3110.05,11,Pizza,Android,Debit Card,4.1,1,12
+SWGY01113,32,Kolkata,11,139.26,1543.34,23,Biryani,Android,Wallet,4.3,1,7
+SWGY01114,31,Mumbai,11,208.77,2151.72,39,Biryani,iOS,,3.7,0,3
+SWGY01115,34,Chennai,10,206.01,2030.48,21,Desserts,Web,Debit Card,4.0,1,6
+SWGY01116,36,Mumbai,9,323.85,2658.96,35,,Web,Cash on Delivery,4.2,1,3
+SWGY01117,28,Bangalore,8,154.82,1170.14,42,Healthy,iOS,Cash on Delivery,3.6,0,12
+SWGY01118,49,Chennai,8,154.93,1205.58,22,Desserts,Android,Wallet,4.3,1,11
+SWGY01119,53,Chennai,8,195.57,1545.35,23,Chinese,Web,Cash on Delivery,3.5,0,4
+SWGY01120,36,Pune,4,132.53,580.73,33,Burger,Web,Credit Card,3.4,1,6
+SWGY01121,42,Pune,7,161.97,1203.57,43,North Indian,Android,Debit Card,2.9,0,12
+SWGY01122,27,Mumbai,9,342.0,3224.13,35,Desserts,Android,Cash on Delivery,3.5,0,13
+SWGY01123,22,Bangalore,5,218.48,1100.5,30,South Indian,Android,Cash on Delivery,3.3,1,13
+SWGY01124,25,Bangalore,10,265.36,2834.09,37,Pizza,Android,Wallet,3.6,0,12
+SWGY01125,32,Kolkata,5,287.01,1388.91,11,Healthy,Android,UPI,4.2,0,9
+SWGY01126,47,Delhi,5,204.4,1064.7,18,South Indian,Android,Cash on Delivery,2.8,1,2
+SWGY01127,44,Bangalore,5,153.86,845.29,32,South Indian,Android,UPI,2.6,1,9
+SWGY01128,50,Mumbai,10,167.51,1613.03,24,Chinese,iOS,Debit Card,3.4,0,4
+SWGY01129,42,Delhi,8,192.05,1589.88,22,Burger,Android,UPI,4.1,1,10
+SWGY01130,48,Hyderabad,5,266.3,1423.17,32,Pizza,iOS,Cash on Delivery,4.0,0,13
+SWGY01131,34,Kolkata,10,211.6,2292.02,26,Burger,Web,Credit Card,3.3,0,2
+SWGY01132,44,Kolkata,10,121.57,1268.66,11,Desserts,Android,Credit Card,4.5,1,4
+SWGY01133,37,Ahmedabad,7,240.38,1609.86,29,Biryani,iOS,Debit Card,3.4,1,13
+SWGY01134,51,Pune,10,331.95,3204.15,29,Desserts,iOS,Cash on Delivery,4.1,0,2
+SWGY01135,25,Bangalore,8,306.78,2218.99,12,Burger,iOS,Debit Card,3.6,1,10
+SWGY01136,37,Pune,5,309.8,1629.82,21,Desserts,Web,Wallet,3.3,1,9
+SWGY01137,52,Chennai,10,302.86,2751.66,11,South Indian,iOS,Wallet,3.4,0,10
+SWGY01138,46,Pune,4,194.46,834.56,23,Desserts,Web,UPI,4.2,0,6
+SWGY01139,33,Delhi,10,295.99,2734.2,25,Desserts,Android,Debit Card,4.0,0,12
+SWGY01140,47,Mumbai,6,152.93,857.35,28,Burger,Web,Credit Card,4.4,0,0
+SWGY01141,54,Bangalore,6,271.27,1620.01,43,South Indian,Android,Debit Card,4.0,0,8
+SWGY01142,49,Bangalore,6,267.56,1681.74,15,Pizza,Android,UPI,2.8,0,8
+SWGY01143,30,Mumbai,10,125.88,1167.92,22,North Indian,iOS,Cash on Delivery,5.0,1,4
+SWGY01144,33,Delhi,8,301.23,2380.98,31,South Indian,iOS,Debit Card,4.0,0,8
+SWGY01145,26,Chennai,5,327.75,1633.11,27,North Indian,Web,UPI,4.1,1,9
+SWGY01146,49,Ahmedabad,9,181.51,1539.55,21,Burger,iOS,Wallet,3.6,1,12
+SWGY01147,26,Kolkata,9,306.85,2549.31,39,South Indian,Android,Credit Card,4.5,0,14
+SWGY01148,34,Ahmedabad,9,138.95,1334.72,16,Chinese,iOS,Cash on Delivery,3.1,1,5
+SWGY01149,35,Ahmedabad,8,257.99,2064.96,41,Biryani,Web,Debit Card,4.2,0,14
+SWGY01150,32,Kolkata,7,231.7,1464.37,28,Chinese,Web,Debit Card,2.6,1,4
+SWGY01151,25,Chennai,11,245.56,2864.87,15,Chinese,iOS,Credit Card,4.2,0,12
+SWGY01152,54,Hyderabad,4,333.03,1460.2,29,Burger,iOS,Wallet,3.2,0,2
+SWGY01153,28,Delhi,4,320.4,1308.76,36,Healthy,Android,Debit Card,4.0,0,10
+SWGY01154,29,Pune,6,300.57,1804.75,16,Desserts,iOS,Credit Card,4.6,0,10
+SWGY01155,31,Kolkata,6,182.95,1180.78,14,Biryani,Web,Credit Card,4.3,1,7
+SWGY01156,36,Delhi,10,329.72,3595.59,20,Healthy,Web,Cash on Delivery,4.5,1,3
+SWGY01157,36,Chennai,9,142.43,1347.1,24,,Android,Credit Card,4.5,1,9
+SWGY01158,26,Ahmedabad,10,316.27,3128.15,12,Chinese,iOS,Credit Card,3.5,1,12
+SWGY01159,50,Chennai,11,195.48,2189.9,14,Healthy,Android,,4.2,1,14
+SWGY01160,40,Mumbai,9,132.37,1239.18,32,Healthy,iOS,Debit Card,2.8,0,12
+SWGY01161,31,Hyderabad,6,273.95,1543.21,18,North Indian,Android,Credit Card,3.4,0,2
+SWGY01162,33,Kolkata,5,173.19,856.83,24,Biryani,Android,Credit Card,4.6,0,12
+SWGY01163,25,Mumbai,7,176.02,1313.43,12,Desserts,Web,Credit Card,3.6,0,5
+SWGY01164,52,Mumbai,10,190.39,1962.83,38,Healthy,Android,Credit Card,2.7,0,7
+SWGY01165,39,Hyderabad,7,134.65,925.79,15,Healthy,Android,Wallet,5.0,1,12
+SWGY01166,37,Chennai,7,160.74,1161.94,26,North Indian,Web,Debit Card,4.1,0,14
+SWGY01167,46,Hyderabad,7,121.18,783.5,35,Biryani,Android,Credit Card,4.3,0,8
+SWGY01168,44,Bangalore,6,222.44,1308.37,30,Biryani,Web,UPI,3.2,1,13
+SWGY01169,33,Chennai,4,139.38,590.2,17,Pizza,Android,UPI,4.0,1,5
+SWGY01170,24,Chennai,6,277.01,1569.15,30,South Indian,iOS,UPI,4.0,0,4
+SWGY01171,30,Pune,7,174.19,1142.77,20,South Indian,Web,Cash on Delivery,3.3,0,11
+SWGY01172,39,Delhi,6,337.02,2204.46,17,Chinese,iOS,Wallet,,1,10
+SWGY01173,35,Mumbai,7,320.39,2112.59,33,Burger,Web,UPI,2.9,0,1
+SWGY01174,25,Ahmedabad,8,186.57,1421.2,44,Burger,Android,Wallet,3.6,0,1
+SWGY01175,50,Kolkata,9,300.14,2954.97,23,Biryani,Web,UPI,4.4,0,8
+SWGY01176,36,Bangalore,4,304.75,1276.21,23,Desserts,Android,Cash on Delivery,3.4,1,1
+SWGY01177,49,Bangalore,8,346.91,2886.06,19,South Indian,iOS,Debit Card,4.9,0,1
+SWGY01178,37,Kolkata,5,257.5,1378.4,21,Pizza,Android,Wallet,2.9,0,2
+SWGY01179,33,Hyderabad,6,138.85,769.1,43,Desserts,Web,Debit Card,3.6,1,2
+SWGY01180,26,Pune,5,268.77,1399.22,19,Burger,Android,Cash on Delivery,,1,3
+SWGY01181,22,Delhi,10,263.75,2639.4,26,Healthy,Web,Wallet,3.7,1,6
+SWGY01182,53,Kolkata,6,266.82,1706.31,26,Healthy,Android,Debit Card,4.6,0,8
+SWGY01183,47,Mumbai,11,190.64,2100.49,12,South Indian,Android,Cash on Delivery,3.2,1,1
+SWGY01184,38,Kolkata,11,317.73,3579.04,40,Burger,iOS,Credit Card,,0,3
+SWGY01185,48,Mumbai,9,340.68,3052.46,10,Burger,Web,Wallet,4.2,1,8
+SWGY01186,45,Ahmedabad,8,170.07,1354.65,21,Desserts,iOS,Debit Card,3.9,0,13
+SWGY01187,47,Delhi,9,140.27,1330.14,13,Chinese,Web,Cash on Delivery,3.9,1,1
+SWGY01188,44,Pune,10,164.74,1689.79,22,Pizza,Web,Credit Card,3.2,0,9
+SWGY01189,43,Kolkata,7,308.73,2218.69,43,South Indian,Web,Wallet,3.8,0,10
+SWGY01190,25,Kolkata,9,275.63,2455.99,30,Chinese,iOS,Credit Card,4.5,1,12
+SWGY01191,30,Kolkata,9,266.29,2411.53,31,Burger,iOS,UPI,2.8,1,0
+SWGY01192,25,Chennai,11,212.41,2451.36,13,South Indian,iOS,Wallet,3.4,0,9
+SWGY01193,28,Delhi,7,252.9,1885.71,27,Biryani,iOS,Cash on Delivery,2.7,1,7
+SWGY01194,44,Kolkata,11,190.81,2181.43,14,Pizza,iOS,Cash on Delivery,4.1,0,8
+SWGY01195,23,Mumbai,6,229.76,1495.46,28,South Indian,iOS,Wallet,4.5,1,6
+SWGY01196,45,Pune,7,302.4,2252.45,11,Chinese,Android,UPI,3.7,1,7
+SWGY01197,52,Bangalore,8,345.69,2799.7,21,Burger,iOS,Wallet,3.2,0,3
+SWGY01198,52,Ahmedabad,9,334.47,3113.45,26,Chinese,iOS,Debit Card,3.2,1,3
+SWGY01199,45,Pune,11,334.79,3996.67,19,Healthy,Web,Cash on Delivery,3.6,1,12
+SWGY01200,47,Delhi,7,212.51,1523.03,43,Healthy,Web,Credit Card,3.6,0,1
