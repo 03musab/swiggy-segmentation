@@ -16,7 +16,14 @@ import os
 # 1. LOAD DATA
 # ─────────────────────────────────────────────────────────────────────────────
 def load_data(filepath: str = "data.csv") -> pd.DataFrame:
-    """Load raw dataset from CSV."""
+    """Load raw dataset from CSV.
+    
+    Resolves relative paths against this script's directory so the app works
+    correctly both locally and on Streamlit Cloud (where CWD ≠ script dir).
+    """
+    if not os.path.isabs(filepath):
+        script_dir = os.path.dirname(os.path.abspath(__file__))
+        filepath = os.path.join(script_dir, filepath)
     df = pd.read_csv(filepath)
     return df
 
@@ -130,7 +137,8 @@ def scale_features(df: pd.DataFrame, save_scaler: bool = True) -> tuple:
     X_scaled = scaler.fit_transform(feature_df)
 
     if save_scaler:
-        joblib.dump(scaler, "scaler.pkl")
+        script_dir = os.path.dirname(os.path.abspath(__file__))
+        joblib.dump(scaler, os.path.join(script_dir, "scaler.pkl"))
 
     return X_scaled, scaler, feature_df
 
